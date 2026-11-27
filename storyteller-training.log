@@ -1,0 +1,33 @@
+{"step": 0, "validation": {"char_perplexity": 4.184869419851273, "accuracy": 0.56695556640625, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 3.556548127220659, "accuracy": 0.6199776785714286, "evaluated_characters": 3584}}
+step 1000: loss 1.696
+step 2000: loss 1.593
+step 3000: loss 1.680
+{"step": 4000, "validation": {"char_perplexity": 3.9889816984314184, "accuracy": 0.580596923828125, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 3.078145837203242, "accuracy": 0.6637834821428571, "evaluated_characters": 3584}}
+step 5000: loss 1.620
+step 6000: loss 1.683
+step 7000: loss 1.684
+{"step": 8000, "validation": {"char_perplexity": 3.9372134558845917, "accuracy": 0.585296630859375, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 3.0015365028546017, "accuracy": 0.6704799107142857, "evaluated_characters": 3584}}
+step 9000: loss 1.669
+step 10000: loss 1.511
+step 11000: loss 1.600
+{"step": 12000, "validation": {"char_perplexity": 3.905120856895137, "accuracy": 0.58770751953125, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 2.9654779250031735, "accuracy": 0.66796875, "evaluated_characters": 3584}}
+step 13000: loss 1.654
+step 14000: loss 1.786
+step 15000: loss 1.605
+{"step": 16000, "validation": {"char_perplexity": 3.859180918746093, "accuracy": 0.589202880859375, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 2.9123566211964387, "accuracy": 0.6690848214285714, "evaluated_characters": 3584}}
+step 17000: loss 1.603
+step 18000: loss 1.852
+step 19000: loss 1.631
+{"step": 20000, "validation": {"char_perplexity": 3.820856773747488, "accuracy": 0.595794677734375, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 2.8905895626117144, "accuracy": 0.6782924107142857, "evaluated_characters": 3584}}
+step 21000: loss 1.645
+step 22000: loss 1.541
+step 23000: loss 1.609
+{"step": 24000, "validation": {"char_perplexity": 3.775048370166621, "accuracy": 0.597686767578125, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 2.8868436809553684, "accuracy": 0.6771763392857143, "evaluated_characters": 3584}}
+step 25000: loss 1.593
+step 26000: loss 1.657
+step 27000: loss 1.511
+{"step": 28000, "validation": {"char_perplexity": 3.7557485810031186, "accuracy": 0.5992431640625, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 2.8548256617210552, "accuracy": 0.6760602678571429, "evaluated_characters": 3584}}
+step 29000: loss 1.514
+step 30000: loss 1.553
+step 31000: loss 1.680
+{"step": 32000, "validation": {"char_perplexity": 3.74514332545116, "accuracy": 0.601165771484375, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 2.834231957881508, "accuracy": 0.6785714285714286, "evaluated_characters": 3584}}

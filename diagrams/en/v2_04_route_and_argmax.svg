@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1510 863" width="1510" height="863">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V2.4  Route a completed row and choose the output byte</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">The stage decoder and write enables let one physical datapath implement QKV, both FFN projections and the LM head.</text>
+<rect x="44" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="171.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Completed</text>
+<text x="171.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">linear_value</text>
+<polygon points="328,146 583,161.54 583,204.46 328,220" fill="#e9e5fb" stroke="#294a67" stroke-width="2"/>
+<text x="455.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Stage decoder</text>
+<text x="455.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">+ write DEMUX</text>
+<polyline points="299,183 328,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="328,183 318.95248336780037,187.25939465066 318.95248336780037,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="612" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="739.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Destination</text>
+<text x="739.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">register / RAM</text>
+<polyline points="583,183 612,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="612,183 602.9524833678004,187.25939465066 602.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="896" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1023.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">LM-head compare</text>
+<text x="1023.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">&amp; best registers</text>
+<polyline points="867,183 896,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="896,183 886.9524833678004,187.25939465066 886.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="1180" y="146" width="255" height="74" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="1307.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">ASCII byte</text>
+<text x="1307.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">on EMIT</text>
+<polyline points="1151,183 1180,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1180,183 1170.9524833678004,187.25939465066 1170.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="44" y="261" width="270" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="179.0" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Small circuit</text>
+<rect x="314" y="261" width="565" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="596.5" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">What it does</text>
+<rect x="879" y="261" width="585" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1171.5" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Concrete detail</text>
+<rect x="44" y="300" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="329.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Stage decoder</text>
+<rect x="314" y="300" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="318.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Translate the current stage to matrix base, row count and</text>
+<text x="326" y="340.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">tiles per row.</text>
+<rect x="879" y="300" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="318.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">QKV has 96 rows. FFN up and LM head have 128. Projection and FFN</text>
+<text x="891" y="340.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">down have 32.</text>
+<rect x="44" y="359" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="388.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Destination demultiplexer</text>
+<rect x="314" y="359" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="377.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Assert only the destination write enable for the current row</text>
+<text x="326" y="399.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">and stage.</text>
+<rect x="879" y="359" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="377.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">QKV: rows 0–31 go to Q, 32–63 to K and 64–95 to V. K and V are</text>
+<text x="891" y="399.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">stored in on-chip cache.</text>
+<rect x="44" y="418" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="447.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Residual adder</text>
+<rect x="314" y="418" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="436.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Add the projection result to the previous hidden value when</text>
+<text x="326" y="458.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">the stage is PROJECT or DOWN.</text>
+<rect x="879" y="418" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="436.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">This keeps the skip connection. For UP, store the result in act</text>
+<text x="891" y="458.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">so GELU can read it.</text>
+<rect x="44" y="477" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="506.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Argmax comparator</text>
+<rect x="314" y="477" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="495.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">In LOGITS, compare the current signed logit with the stored</text>
+<text x="326" y="517.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">maximum.</text>
+<rect x="879" y="477" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="495.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">A greater logit replaces both best_score and best (the row&#x27;s</text>
+<text x="891" y="517.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">ASCII ID). A tie keeps the earlier row.</text>
+<rect x="44" y="536" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="565.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Result write enable</text>
+<rect x="314" y="536" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="554.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">EMIT registers best and pulses char_valid. The board writes</text>
+<text x="326" y="576.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">one byte into the story register.</text>
+<rect x="879" y="536" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="554.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">The first 15 bytes also feed the next token slot. The 16th sets</text>
+<text x="891" y="576.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">done and ends inference.</text>
+<text x="44" y="629.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">The RTL uses per-destination write enables and indexed memories. DEMUX describes the equivalent hardware behavior.</text>
+</svg>

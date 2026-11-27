@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1510 1050" width="1510" height="1050">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V1.6  MAC, divider and result capture controllers</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">Mealy means an edge action depends on an input; Moore means a visible output is determined by the current registered state.</text>
+<text x="44" y="133.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#176a77">A. gemv_mac16 — one-state registered Mealy controller</text>
+<rect x="52" y="169" width="296" height="68" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="200.0" y="203.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#17304a">ACCEPT / HOLD</text>
+<polyline points="348,190 533,190 533,222 348,222" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="348,222 357.04751663219963,217.74060534934 357.04751663219963,226.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="667" y="164.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">tile_valid / update acc; last_tile / publish row</text>
+<text x="574" y="215.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">Invalid tile: hold acc and row data, clear row_valid. Reset: clear all three registers.</text>
+<text x="52" y="277.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">The core schedules first and last tiles. The MAC has no separate row-state register.</text>
+<text x="44" y="337.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#176a77">B. attention_divider — Moore interface with a registered READY state</text>
+<rect x="52" y="378" width="270" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="187.0" y="403.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">IDLE</text>
+<text x="187.0" y="426.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">ready=0</text>
+<rect x="496" y="378" width="270" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="631.0" y="403.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">ITERATE</text>
+<text x="631.0" y="426.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">ready=0</text>
+<rect x="990" y="378" width="270" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1125.0" y="403.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">READY</text>
+<text x="1125.0" y="426.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">ready=1</text>
+<polyline points="322,414 496,414" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="496,414 486.95248336780037,418.25939465066 486.95248336780037,409.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="409" y="395.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">start / load operands</text>
+<polyline points="766,414 990,414" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="990,414 980.9524833678004,418.25939465066 980.9524833678004,409.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="878" y="395.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">remaining=1 / save quotient</text>
+<polyline points="576,452 576,505 686,505 686,452" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="686,452 690.2593946506599,461.04751663219963 681.7406053493401,461.04751663219963" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="632" y="529.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">remaining&gt;1 / shift &amp; subtract</text>
+<polyline points="1125,452 1125,576 187,576 187,452" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="187,452 191.25939465066,461.04751663219963 182.74060534934,461.04751663219963" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="656" y="561.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">next clock without start</text>
+<text x="52" y="615.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">RTL encodes ITERATE with remaining&gt;0 and READY with the ready bit. start has priority and can reload operands.</text>
+<text x="44" y="674.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#176a77">C. Result capture / cycle count — guarded register controller</text>
+<rect x="44" y="712" width="250" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="169.0" y="731.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Current mode</text>
+<rect x="294" y="712" width="410" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="499.0" y="731.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Condition</text>
+<rect x="704" y="712" width="760" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1084.0" y="731.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Synchronous action</text>
+<rect x="44" y="751" width="250" height="48" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="775.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">COLLECT</text>
+<rect x="294" y="751" width="410" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="306" y="775.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">char_valid &amp;&amp; received &lt; 16</text>
+<rect x="704" y="751" width="760" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="716" y="775.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Write one ASCII byte at story[received]; increment received.</text>
+<rect x="44" y="799" width="250" height="48" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="823.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">COUNT</text>
+<rect x="294" y="799" width="410" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="306" y="823.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">busy</text>
+<rect x="704" y="799" width="760" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="716" y="823.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Increment busy_cycles while inference runs. This operation can overlap COLLECT.</text>
+<rect x="44" y="847" width="250" height="48" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="871.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">CLEAR</text>
+<rect x="294" y="847" width="410" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="306" y="871.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">reset</text>
+<rect x="704" y="847" width="760" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="716" y="871.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Clear story, received and busy_cycles. The reset branch has priority.</text>
+<text x="44" y="920.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">COLLECT and COUNT describe simultaneous enables in the board wrapper, not extra encoded states.</text>
+</svg>

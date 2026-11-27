@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 1100" width="1340" height="1100">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V3A  GEMV ASMD</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">矩形為狀態，菱形為條件，圓角為條件資料更新。同一狀態的判斷與條件更新屬於同一拍。</text>
+<rect x="512" y="132" width="316" height="52" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="158.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#17304a">從 Q_PACK 結尾進入：row=0, tile=0</text>
+<rect x="512" y="220" width="316" height="62" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="240.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">G_FETCH</text>
+<text x="670.0" y="262.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">擷取目前 tile 的 ROM 資料</text>
+<polyline points="670,184 670,220" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,220 665.7406053493401,210.95248336780037 674.2593946506599,210.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="512" y="321" width="316" height="64" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="342.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">G_SEND</text>
+<text x="670.0" y="364.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">tile_valid=1；MAC 更新 acc</text>
+<polyline points="670,282 670,321" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,321 665.7406053493401,311.95248336780037 674.2593946506599,311.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<polygon points="670.0,417 775,463.0 670.0,509 565,463.0" fill="#fff2ce" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="463.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#17304a">末 tile？</text>
+<polyline points="670,385 670,417" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,417 665.7406053493401,407.95248336780037 674.2593946506599,407.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="128" y="434" width="258" height="57" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="257.0" y="462.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#17304a">tile ← tile + 1</text>
+<polyline points="565,463 386,463" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="386,463 395.04751663219963,458.74060534934 395.04751663219963,467.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="475.5" y="451.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">否</text>
+<polyline points="128,463 88,463 88,251 512,251" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="512,251 502.95248336780037,255.25939465066 502.95248336780037,246.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="512" y="542" width="316" height="64" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="563.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">G_SCALE</text>
+<text x="670.0" y="585.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">等待 MAC 的 row_valid</text>
+<polyline points="670,509 670,542" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,542 665.7406053493401,532.9524833678004 674.2593946506599,532.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="694" y="525.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">是</text>
+<polygon points="670.0,637 780,682.0 670.0,727 560,682.0" fill="#fff2ce" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="682.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#17304a">row_valid？</text>
+<polyline points="670,606 670,637" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,637 665.7406053493401,627.9524833678004 674.2593946506599,627.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="780,682 1000,682 1000,574 828,574" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="828,574 837.0475166321996,569.7406053493401 837.0475166321996,578.2593946506599" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="906" y="668.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">否：留在 G_SCALE</text>
+<rect x="493" y="756" width="354" height="56" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="784.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#17304a">scaled_sum ← row_sum × weight_scale</text>
+<polyline points="670,727 670,756" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,756 665.7406053493401,746.9524833678004 674.2593946506599,746.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="694" y="741.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">是</text>
+<rect x="493" y="840" width="354" height="65" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="862.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">G_STORE</text>
+<text x="670.0" y="883.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">shift + bias；依 stage 寫入／更新 best</text>
+<polyline points="670,812 670,840" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,840 665.7406053493401,830.9524833678004 674.2593946506599,830.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<polygon points="670.0,931 775,975.0 670.0,1019 565,975.0" fill="#fff2ce" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="975.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#17304a">末 row？</text>
+<polyline points="670,905 670,931" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,931 665.7406053493401,921.9524833678004 674.2593946506599,921.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="128" y="949" width="258" height="54" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="257.0" y="976.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#17304a">row ← row + 1；tile ← 0</text>
+<polyline points="565,975 386,975" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="386,975 395.04751663219963,970.7406053493401 395.04751663219963,979.2593946506599" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="475.5" y="963.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">否</text>
+<polyline points="128,975 52,975 52,232 512,232" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="512,232 502.95248336780037,236.25939465066 502.95248336780037,227.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="969" y="947" width="327" height="58" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="1132.5" y="976.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">轉接下一段，見 V1B</text>
+<polyline points="775,975 969,975" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="969,975 959.9524833678004,979.2593946506599 959.9524833678004,970.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="872.0" y="963.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">是</text>
+<text x="45" y="1065.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">每列 2 個 tile，FFN down projection 每列 8 個 tile。MAC 的首 tile 會覆蓋上一列累加值。</text>
+</svg>

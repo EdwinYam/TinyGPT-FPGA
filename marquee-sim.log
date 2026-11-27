@@ -1,0 +1,22 @@
+Reading pref.tcl
+
+# 2020.1
+
+# vsim -c -onfinish exit work.tinygpt_de1_tb -do "run -all" 
+# Start time: 09:59:27 on Nov 19,2026
+# Loading sv_std.std
+# Loading work.tinygpt_de1_tb
+# Loading work.tinygpt_de1
+# Loading work.tinygpt_core
+# Loading work.gemv_mac16
+# Loading work.attention_divider
+# Loading work.seg7
+# Loading work.ascii_seg7
+# Loading work.story_marquee
+# Loading work.altsource_probe
+# run -all
+# PASS: input glyph and hex, standalone inference, marquee, pause, resume, wrap and reset
+# ** Note: $finish    : rtl/tinygpt_de1_tb.sv(71)
+#    Time: 2439300 ns  Iteration: 1  Instance: /tinygpt_de1_tb
+# End time: 09:59:31 on Nov 19,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0

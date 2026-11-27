@@ -1,0 +1,109 @@
+target step 1/1500, loss 4.848
+target step 250/1500, loss 2.135
+target step 500/1500, loss 1.851
+target step 750/1500, loss 1.595
+target step 1000/1500, loss 1.530
+target step 1250/1500, loss 1.486
+target step 1500/1500, loss 1.291
+{
+  "settings": {
+    "config": "target",
+    "steps": 1500,
+    "batch_size": 16,
+    "threads": 4,
+    "seed": 535
+  },
+  "torch": "2.15.0+cpu",
+  "parameters": 112384,
+  "train_corpus_chars": 3933415,
+  "validation_corpus_chars": 491088,
+  "training_seconds": 41.8,
+  "results": {
+    "fp32": {
+      "char_perplexity": 4.098648689049438,
+      "accuracy": 0.56781005859375,
+      "evaluated_characters": 32768,
+      "samples": [
+        {
+          "prompt": "Once",
+          "greedy_16": " the bird a big ",
+          "greedy_80": " the bird a big bird named Tim wanted to the bird saw the bird named Tim. They w",
+          "top8_80": " the big was sad his tare. He was so friend. She little backed and saw see and t"
+        },
+        {
+          "prompt": "One day",
+          "greedy_16": ", Tim was sad sa",
+          "greedy_80": ", Tim was sad sad sad sad sad. They saw so happy the bird not the bird not the b",
+          "top8_80": ", Tim was suped oor the creating and friend. She liked things to play with her t"
+        },
+        {
+          "prompt": "The little dog",
+          "greedy_16": " named Tim wante",
+          "greedy_80": " named Tim wanted to the bird sad. They wanted to the bird named Tim was saw so ",
+          "top8_80": " named Mify saw his together. Tom bird saw ith bird. They for shiny see his the "
+        },
+        {
+          "prompt": "Lily found a",
+          "greedy_16": " big bird and sa",
+          "greedy_80": " big bird and said, \"I can said, \"I can said, \"I can said, \"I can said, \"I can s",
+          "top8_80": " big big reas song them. She says, \"It wants! They saw a so make the crite and a"
+        },
+        {
+          "prompt": "A dragon lost",
+          "greedy_16": " and saw so she ",
+          "greedy_80": " and saw so she story. They saw a big bird saw so happy the bird saw she story s",
+          "top8_80": " and saide the gave a find and he friends.\nA the show their friends wongs and ha"
+        },
+        {
+          "prompt": "In the forest",
+          "greedy_16": " to the bird and",
+          "greedy_80": " to the bird and said, \"I can said, \"I can said, \"I can said, \"I can said, \"I ca",
+          "top8_80": " togetherfert. He thining ame ball named Tomm and Mia and said, \"You day!\" I wan"
+        }
+      ]
+    },
+    "int8_weights_simulated": {
+      "char_perplexity": 4.102704094734678,
+      "accuracy": 0.567413330078125,
+      "evaluated_characters": 32768,
+      "samples": [
+        {
+          "prompt": "Once",
+          "greedy_16": " the bird and sa",
+          "greedy_80": " the bird and saw so she story. They saw a big bird saw so happy the bird saw sh",
+          "top8_80": " there stheing ot becan finds. She said, \"Tom!\" smy said,\" Tim and Tim's said, \""
+        },
+        {
+          "prompt": "One day",
+          "greedy_16": ", Tim was sad sa",
+          "greedy_80": ", Tim was sad sad sad sad sad. They saw so she story saw so happy the bird she s",
+          "top8_80": ", Tim was suped oor the creating and cat rich. Lily and Tom saw she me and saw a"
+        },
+        {
+          "prompt": "The little dog",
+          "greedy_16": " named Tim wante",
+          "greedy_80": " named Tim wanted to the bird sad. They wanted to the bird named Tim wanted to t",
+          "top8_80": " named Mifelt fished talk.\n\nOnce upon a time, there was named Tom wanted to cat "
+        },
+        {
+          "prompt": "Lily found a",
+          "greedy_16": " big bird and sa",
+          "greedy_80": " big bird and said, \"I can said, \"I can said, \"I can said, \"I can said, \"I can s",
+          "top8_80": " big big reas song them. She says, \"It wants! They saw things the cat a many tha"
+        },
+        {
+          "prompt": "A dragon lost",
+          "greedy_16": " and saw so she ",
+          "greedy_80": " and saw so she story. They saw a big bird saw so happy the bird saw she story s",
+          "top8_80": " and saide the druny. It have the man she ble bead.\nThe park you, he momething s"
+        },
+        {
+          "prompt": "In the forest",
+          "greedy_16": " to the bird and",
+          "greedy_80": " to the bird and said, \"I can said, \"I can said, \"I can said, \"I can said, \"I ca",
+          "top8_80": " togetherfert. He thining atic freents and ate friends tred and saw home, she mo"
+        }
+      ]
+    }
+  }
+}

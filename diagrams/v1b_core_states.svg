@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1550 1090" width="1550" height="1090">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V1B  推論核心狀態拆解</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">各框使用 RTL 狀態名。五組是閱讀用分區，tinygpt_core 內實作為同一個 state register。</text>
+<rect x="40" y="141" width="1470" height="138" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="58" y="165.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#176a77">A  Embedding</text>
+<rect x="60" y="190" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="146.0" y="211.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">EMB_TOKEN</text>
+<rect x="260" y="190" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="346.0" y="211.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">EMB_POS</text>
+<polyline points="232,211 260,211" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="260,211 250.95248336780037,215.25939465066 250.95248336780037,206.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="460" y="190" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="546.0" y="211.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">EMB_SAVE</text>
+<polyline points="432,211 460,211" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="460,211 450.95248336780037,215.25939465066 450.95248336780037,206.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="60" y="257.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">32 維完成 → B／norm_stage=0。其餘：index++ → EMB_TOKEN。</text>
+<rect x="40" y="291" width="1470" height="138" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="58" y="315.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#176a77">B  LayerNorm</text>
+<rect x="60" y="340" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="146.0" y="361.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">N_SUM</text>
+<rect x="260" y="340" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="346.0" y="361.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">N_VAR</text>
+<polyline points="232,361 260,361" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="260,361 250.95248336780037,365.25939465066 250.95248336780037,356.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="460" y="340" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="546.0" y="361.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">N_INDEX</text>
+<polyline points="432,361 460,361" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="460,361 450.95248336780037,365.25939465066 450.95248336780037,356.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="660" y="340" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="746.0" y="361.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">N_WAIT</text>
+<polyline points="632,361 660,361" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="660,361 650.9524833678004,365.25939465066 650.9524833678004,356.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="860" y="340" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="946.0" y="361.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">N_MUL</text>
+<polyline points="832,361 860,361" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="860,361 850.9524833678004,365.25939465066 850.9524833678004,356.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="1060" y="340" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1146.0" y="361.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">N_WRITE</text>
+<polyline points="1032,361 1060,361" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1060,361 1050.9524833678004,365.25939465066 1050.9524833678004,356.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="60" y="407.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">N_SUM、N_VAR 各掃 32 維。N_WRITE 逐維回 N_WAIT，完成後 → C／QKV、UP 或 LOGITS。</text>
+<rect x="40" y="441" width="1470" height="138" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="58" y="465.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#176a77">C  Quantization / GEMV</text>
+<rect x="60" y="490" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="146.0" y="511.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">Q_SCAN</text>
+<rect x="260" y="490" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="346.0" y="511.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">Q_PACK</text>
+<polyline points="232,511 260,511" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="260,511 250.95248336780037,515.2593946506599 250.95248336780037,506.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="460" y="490" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="546.0" y="511.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">G_FETCH</text>
+<polyline points="432,511 460,511" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="460,511 450.95248336780037,515.2593946506599 450.95248336780037,506.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="660" y="490" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="746.0" y="511.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">G_SEND</text>
+<polyline points="632,511 660,511" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="660,511 650.9524833678004,515.2593946506599 650.9524833678004,506.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="860" y="490" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="946.0" y="511.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">G_SCALE</text>
+<polyline points="832,511 860,511" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="860,511 850.9524833678004,515.2593946506599 850.9524833678004,506.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="1060" y="490" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1146.0" y="511.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">G_STORE</text>
+<polyline points="1032,511 1060,511" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1060,511 1050.9524833678004,515.2593946506599 1050.9524833678004,506.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="60" y="557.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">Q_SCAN/Q_PACK 逐元素；非末 tile → G_FETCH；G_SCALE 等 row_valid；G_STORE 非末 row → G_FETCH。</text>
+<rect x="40" y="591" width="1470" height="138" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="58" y="615.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#176a77">D  Attention</text>
+<rect x="60" y="640" width="148" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="134.0" y="661.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">K_FETCH</text>
+<rect x="236" y="640" width="148" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="310.0" y="661.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">K_ADD</text>
+<polyline points="208,661 236,661" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="236,661 226.95248336780037,665.2593946506599 226.95248336780037,656.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="412" y="640" width="148" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="486.0" y="661.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">E_FETCH</text>
+<polyline points="384,661 412,661" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="412,661 402.95248336780037,665.2593946506599 402.95248336780037,656.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="588" y="640" width="148" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="662.0" y="661.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">E_SAVE</text>
+<polyline points="560,661 588,661" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="588,661 578.9524833678004,665.2593946506599 578.9524833678004,656.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="764" y="640" width="148" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="838.0" y="661.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">V_FETCH</text>
+<polyline points="736,661 764,661" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="764,661 754.9524833678004,665.2593946506599 754.9524833678004,656.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="940" y="640" width="148" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1014.0" y="661.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">V_ADD</text>
+<polyline points="912,661 940,661" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="940,661 930.9524833678004,665.2593946506599 930.9524833678004,656.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="1116" y="640" width="148" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1190.0" y="661.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">DIV_START</text>
+<polyline points="1088,661 1116,661" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1116,661 1106.9524833678004,665.2593946506599 1106.9524833678004,656.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="1292" y="640" width="148" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1366.0" y="661.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">DIV_WAIT</text>
+<polyline points="1264,661 1292,661" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1292,661 1282.9524833678004,665.2593946506599 1282.9524833678004,656.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="60" y="707.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">K_ADD 逐 lane/位置算分數；E_SAVE 逐位置存 exp；V_ADD 逐位置累加；DIV_WAIT 完成一個 V 維度。</text>
+<rect x="40" y="741" width="1470" height="138" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="58" y="765.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#176a77">E  GELU / 自回歸輸出</text>
+<rect x="60" y="790" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="146.0" y="811.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">GELU_FETCH</text>
+<rect x="260" y="790" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="346.0" y="811.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">GELU_SAVE</text>
+<polyline points="232,811 260,811" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="260,811 250.95248336780037,815.2593946506599 250.95248336780037,806.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="460" y="790" width="172" height="42" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="546.0" y="811.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">EMIT</text>
+<text x="60" y="857.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">GELU_SAVE 逐維回 GELU_FETCH，128 維完成 → C／DOWN。EMIT 未滿 16 → A；滿 16 → IDLE。</text>
+<rect x="40" y="903" width="1470" height="143" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="60" y="927.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#176a77">結束條件與分區轉接</text>
+<text x="60" y="953.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">G_STORE：QKV 未到最後 prompt 位置 → A；QKV 已到最後位置 → D；PROJECT → B／norm_stage=1。</text>
+<text x="60" y="976.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">G_STORE：UP → E／GELU_FETCH；DOWN → B／norm_stage=2；LOGITS → E／EMIT。</text>
+<text x="60" y="999.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">DIV_WAIT：div_ready 後，還有 lane → V_FETCH；還有 head → K_FETCH；兩個 head 完成 → C／PROJECT。</text>
+<text x="60" y="1022.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">旁路控制：divider 以 remaining 計 48 次後發出 ready；GEMV 累加器由 tile_valid / first_tile / last_tile 控制。</text>
+</svg>

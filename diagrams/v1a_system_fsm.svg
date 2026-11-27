@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 780" width="1420" height="780">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V1A  系統控制 FSM</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">50 MHz 單時脈。面板狀態由 busy、done、paused 推導，推論狀態細節見 V1B。</text>
+<text x="45" y="135.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#176a77">面板／顯示狀態</text>
+<rect x="65" y="170" width="240" height="82" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="185.0" y="199.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">INPUT</text>
+<text x="185.0" y="222.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">HEX 顯示字形、長度及 hex</text>
+<rect x="415" y="170" width="240" height="82" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="535.0" y="199.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">INFERENCE</text>
+<text x="535.0" y="222.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">LEDR8 = 1</text>
+<rect x="765" y="170" width="240" height="82" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="885.0" y="199.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">SCROLL</text>
+<text x="885.0" y="222.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">LEDR9 = 1</text>
+<rect x="1115" y="170" width="240" height="82" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1235.0" y="199.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">PAUSED</text>
+<text x="1235.0" y="222.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">LEDR9 = LEDR8 = 1</text>
+<polyline points="305,211 415,211" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="415,211 405.95248336780037,215.25939465066 405.95248336780037,206.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="360" y="184.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">KEY1 + 有 prompt</text>
+<polyline points="655,211 765,211" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="765,211 755.9524833678004,215.25939465066 755.9524833678004,206.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="710" y="192.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">done</text>
+<polyline points="1005,195 1115,195" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1115,195 1105.9524833678004,199.25939465066 1105.9524833678004,190.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="1060" y="180.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">KEY2</text>
+<polyline points="1115,231 1005,231" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1005,231 1014.0475166321996,226.74060534934 1014.0475166321996,235.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="1060" y="249.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">KEY2</text>
+<polyline points="113,252 113,300 258,300 258,252" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="258,252 262.25939465066,261.04751663219963 253.74060534934,261.04751663219963" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="186" y="321.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">KEY0：ASCII 合法且長度 &lt; 48</text>
+<text x="980" y="310.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">KEY3 / reset：任一狀態回 INPUT，清除 prompt、結果及播放位置。</text>
+<text x="45" y="371.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#176a77">推論 FSM 高階流程</text>
+<rect x="65" y="420" width="210" height="86" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="170.0" y="452.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">IDLE</text>
+<text x="170.0" y="473.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">收 prompt、鎖存 profile</text>
+<rect x="310" y="420" width="210" height="86" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="415.0" y="452.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">PREFILL</text>
+<text x="415.0" y="473.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Embedding → LN → QKV</text>
+<rect x="565" y="420" width="210" height="86" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="670.0" y="452.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">ATTENTION</text>
+<text x="670.0" y="473.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">查快取 K/V 並計算注意力</text>
+<rect x="820" y="420" width="210" height="86" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="925.0" y="452.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">FFN + LM HEAD</text>
+<text x="925.0" y="473.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">殘差、LayerNorm、argmax</text>
+<rect x="1075" y="420" width="210" height="86" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1180.0" y="452.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">EMIT</text>
+<text x="1180.0" y="473.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">char_valid，寫入結果</text>
+<polyline points="275,463 310,463" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="310,463 300.95248336780037,467.25939465066 300.95248336780037,458.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="520,463 565,463" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="565,463 555.9524833678004,467.25939465066 555.9524833678004,458.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="775,463 820,463" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="820,463 810.9524833678004,467.25939465066 810.9524833678004,458.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="1030,463 1075,463" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1075,463 1065.9524833678004,467.25939465066 1065.9524833678004,458.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="1180,506 1180,576 418,576 418,506" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="418,506 422.25939465066,515.0475166321996 413.74060534934,515.0475166321996" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="800" y="560.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">未滿 16 字元：回填 token，再算新增位置的 QKV</text>
+<polyline points="1230,506 1230,682 170,682 170,506" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="170,506 174.25939465066,515.0475166321996 165.74060534934,515.0475166321996" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="680" y="660.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">第 16 字元：busy ← 0、done ← 1，回 IDLE；KEY3 後可再輸入</text>
+<text x="45" y="735.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">PREFILL 首次掃描 1–48 個 prompt 位置。後續沿用既有 KV cache，只處理新增 token。</text>
+</svg>

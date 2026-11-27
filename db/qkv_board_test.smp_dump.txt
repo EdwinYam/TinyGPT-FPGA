@@ -1,0 +1,8 @@
+
+State Machine - |qkv_board_test|state
+Name state.CHECK state.SEND_1 state.SEND_0 state.FETCH_0 state.DONE 
+state.FETCH_0 0 0 0 0 0 
+state.SEND_0 0 0 1 1 0 
+state.SEND_1 0 1 0 1 0 
+state.CHECK 1 0 0 1 0 
+state.DONE 0 0 0 1 1 

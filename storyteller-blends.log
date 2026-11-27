@@ -1,0 +1,8 @@
+blend_35.pt ['Once upon a time, th', 'the bird and said, ', 'I want to play with', 'He is mom said, "Tha', 'The dragon a time, there w', 'A little robot the book at the', 'The moon the bird and sa', 'The moon ate the ball stoppe', 'A fox was a big and s', 'A fox stole boy named Tim w', 'A purple cat was so happy to']
+{'accuracy': 0.671875, 'char_perplexity': 3.0910685257545305, 'evaluated_characters': 896}
+blend_55.pt ['Once upon a time, a ', 'the bird and said, ', 'I wanted to play wi', 'He is a little girl ', 'The dragon a time, there w', 'A little robot to the pick wit', 'The moon the ball she wa', 'The moon ate a little girl a', 'A fox with the bird a', 'A fox stole boy with his mo', 'A purple cat was started to ']
+{'accuracy': 0.6618303571428571, 'char_perplexity': 3.3389287064767834, 'evaluated_characters': 896}
+blend_75.pt ['Once upon a time, a ', 'the sun took a nick', 'I will find a star ', 'He is a looked at th', 'The dragon a time, and so ', 'A little robot baked at the st', 'The moon wore a little g', 'The moon ate a little dog wi', 'A fox wore a little g', 'A fox stole built a bird wi', 'A purple cat was started a l']
+{'accuracy': 0.6439732142857143, 'char_perplexity': 3.620660716755044, 'evaluated_characters': 896}
+blend_100.pt ['Once upon a time, a ', 'the sun took a nick', 'I will find a star ', 'He is a moon mouse a', 'The dragon lost a tiny wan', 'A little robot made a little g', 'The moon wore a hat. It ', 'The moon ate a cookie. A can', 'A fox wore a bow with', 'A fox stole built a tiny ki', 'A purple cat was starte and ']
+{'accuracy': 0.5982142857142857, 'char_perplexity': 4.1783321864044085, 'evaluated_characters': 896}

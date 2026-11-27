@@ -1,0 +1,56 @@
+[
+  {
+    "checkpoint": "C:\\Users\\wiixb\\Documents\\UW_2026_Fall\\EEP_535\\lab4\\tinygpt\\runs\\extended\\baseline.pt",
+    "sha256": "94b5a2232e25bec31620ac1f52f2f30fe1a5df30cff855da0b77731ae74a59a0",
+    "short_prefix": {
+      "accuracy": 0.6395089285714286,
+      "char_perplexity": 3.399143181844947,
+      "evaluated_characters": 896
+    },
+    "samples": {
+      "Once": " upon a time, th",
+      "One day": ", a big the big ",
+      "The little dog": " to the big the ",
+      "Lily found a": "nd sad. They was",
+      "A dragon lost": " and the big the",
+      "In the forest": " and the big the",
+      "the": " ball the bird t",
+      "I w": "ill the bird the",
+      "He i": "s to the bird th",
+      "The dragon": " the bird said, ",
+      "A little robot": " the bird the ba",
+      "The moon": " the bird the bi",
+      "A fox": " the bird the bi",
+      "At night": " the bird the bi",
+      "The wizard": " and sad. They w",
+      "I can": " to the bird the"
+    }
+  },
+  {
+    "checkpoint": "runs\\storyteller\\step_04000.pt",
+    "sha256": "ec0168505af3447c9d1b1b011772c0a0d0086348adbe98d9294757df214b88fe",
+    "short_prefix": {
+      "accuracy": 0.6595982142857143,
+      "char_perplexity": 3.035949922079476,
+      "evaluated_characters": 896
+    },
+    "samples": {
+      "Once": " upon a time, th",
+      "One day": ", a big became t",
+      "The little dog": " to the bird the",
+      "Lily found a": " big became to h",
+      "A dragon lost": " and said, \"I wi",
+      "In the forest": " and said, \"I wi",
+      "the": "red to her the b",
+      "I w": "ant the bird the",
+      "He i": "s mom and said, ",
+      "The dragon": " the bird the bi",
+      "A little robot": " the bird said, ",
+      "The moon": ". They were was ",
+      "A fox": " the bird the bi",
+      "At night": " the bird the bi",
+      "The wizard": " and said, \"I wi",
+      "I can": " the bird the bi"
+    }
+  }
+]

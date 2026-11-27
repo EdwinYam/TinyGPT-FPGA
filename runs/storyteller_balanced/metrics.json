@@ -1,0 +1,54 @@
+[
+  {
+    "step": 0,
+    "validation": {
+      "char_perplexity": 3.77504835610347,
+      "accuracy": 0.597686767578125,
+      "evaluated_characters": 32768
+    },
+    "short_prefix": {
+      "char_perplexity": 2.8868436809553684,
+      "accuracy": 0.6771763392857143,
+      "evaluated_characters": 3584
+    }
+  },
+  {
+    "step": 1200,
+    "validation": {
+      "char_perplexity": 3.97485046320406,
+      "accuracy": 0.579925537109375,
+      "evaluated_characters": 32768
+    },
+    "short_prefix": {
+      "char_perplexity": 3.0142184331322093,
+      "accuracy": 0.6651785714285714,
+      "evaluated_characters": 3584
+    }
+  },
+  {
+    "step": 2400,
+    "validation": {
+      "char_perplexity": 3.8995948226369843,
+      "accuracy": 0.584320068359375,
+      "evaluated_characters": 32768
+    },
+    "short_prefix": {
+      "char_perplexity": 2.9662540875365626,
+      "accuracy": 0.666015625,
+      "evaluated_characters": 3584
+    }
+  },
+  {
+    "step": 3600,
+    "validation": {
+      "char_perplexity": 3.8616864463818845,
+      "accuracy": 0.590301513671875,
+      "evaluated_characters": 32768
+    },
+    "short_prefix": {
+      "char_perplexity": 2.929465527876467,
+      "accuracy": 0.6766183035714286,
+      "evaluated_characters": 3584
+    }
+  }
+]

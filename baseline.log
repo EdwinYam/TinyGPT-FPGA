@@ -1,0 +1,109 @@
+baseline step 1/1500, loss 4.860
+baseline step 250/1500, loss 2.291
+baseline step 500/1500, loss 2.125
+baseline step 750/1500, loss 1.824
+baseline step 1000/1500, loss 1.778
+baseline step 1250/1500, loss 1.731
+baseline step 1500/1500, loss 1.494
+{
+  "settings": {
+    "config": "baseline",
+    "steps": 1500,
+    "batch_size": 16,
+    "threads": 4,
+    "seed": 535
+  },
+  "torch": "2.15.0+cpu",
+  "parameters": 18912,
+  "train_corpus_chars": 3933415,
+  "validation_corpus_chars": 491088,
+  "training_seconds": 15.1,
+  "results": {
+    "fp32": {
+      "char_perplexity": 5.082364715820886,
+      "accuracy": 0.50799560546875,
+      "evaluated_characters": 32768,
+      "samples": [
+        {
+          "prompt": "Once",
+          "greedy_16": "d the big and th",
+          "greedy_80": "d the big and the big and the bird and said, \"They was a big and saw ant the big",
+          "top8_80": "d to the lick to play with bear fick stor tile foould and a said, \"One day, she "
+        },
+        {
+          "prompt": "One day",
+          "greedy_16": ", the big and th",
+          "greedy_80": ", the big and the bird fould the big bird and said, \"They was a big and saw ant ",
+          "top8_80": ", bout waing the fashen, bull beall his hady! They said. Shear was a time and hi"
+        },
+        {
+          "prompt": "The little dog",
+          "greedy_16": "ether said, \"I w",
+          "greedy_80": "ether said, \"I want the saw the bird and said, \"They was a big and saw ant the b",
+          "top8_80": "eth partes. He ticke othey something boy cory. I for the som. They his tamed to "
+        },
+        {
+          "prompt": "Lily found a",
+          "greedy_16": " big and the bir",
+          "greedy_80": " big and the bird fould the big bird and said, \"They was a big and saw ant the b",
+          "top8_80": " bing a flown the park, The done and was vifereth to her was. Tim fout the was t"
+        },
+        {
+          "prompt": "A dragon lost",
+          "greedy_16": " and the big and",
+          "greedy_80": " and the big and the bird and said, \"They was a big and saw ant the big and saw ",
+          "top8_80": " and the came sows a fun had bird happy cathed bird friend the smiled sad said, "
+        },
+        {
+          "prompt": "In the forest",
+          "greedy_16": " and the big and",
+          "greedy_80": " and the big and the bird and said, \"They was a big and saw ant the big and saw ",
+          "top8_80": " and the came sows a fun had bird happy cathed bird friend the smiled sad said, "
+        }
+      ]
+    },
+    "int8_weights_simulated": {
+      "char_perplexity": 5.095114735440049,
+      "accuracy": 0.506256103515625,
+      "evaluated_characters": 32768,
+      "samples": [
+        {
+          "prompt": "Once",
+          "greedy_16": "d the big and th",
+          "greedy_80": "d the big and the big and the big and said, \"They wanted to the big and saw ant ",
+          "top8_80": "d to the light mem so his foor and saw a bitle foould and a said, \"So, som was t"
+        },
+        {
+          "prompt": "One day",
+          "greedy_16": ", the big and th",
+          "greedy_80": ", the big and the big back the saw the bird and said, \"They was a big and saw an",
+          "top8_80": ", and smaked to fame fast. Sara. He was watcted to she so any alll the back was "
+        },
+        {
+          "prompt": "The little dog",
+          "greedy_16": "ether said, \"I w",
+          "greedy_80": "ether said, \"I want the saw the bird and said, \"They was a big and saw ant the b",
+          "top8_80": "eth partes. He tim with fash moust and saiden the gretthen, they fun. They but s"
+        },
+        {
+          "prompt": "Lily found a",
+          "greedy_16": " big and said, \"",
+          "greedy_80": " big and said, \"They was a big back the big big and saw ant the big and saw ant ",
+          "top8_80": " big the came sely with her. They happy cath. They was stor they fun. They but s"
+        },
+        {
+          "prompt": "A dragon lost",
+          "greedy_16": " and said, \"They",
+          "greedy_80": " and said, \"They was a big and said, \"They was a big and saw ant the big and saw",
+          "top8_80": " and saw ver wat's worge.\"\nOne day, at they find it was for she happy with bried"
+        },
+        {
+          "prompt": "In the forest",
+          "greedy_16": " and the big and",
+          "greedy_80": " and the big and the big and said, \"They wanted to the big and saw ant the big a",
+          "top8_80": " and the came soway.\nAlll shanked Tim. The lue and saw thing. They lined to and "
+        }
+      ]
+    }
+  }
+}

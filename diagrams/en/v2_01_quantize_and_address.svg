@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1510 1030" width="1510" height="1030">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V2.1  Prepare activations and fetch weights</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">Before a MAC cycle, the controller converts one input vector to INT8 and reads the matching tile from the selected model ROM.</text>
+<rect x="44" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="171.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Absolute value +</text>
+<text x="171.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">running maximum</text>
+<rect x="328" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="455.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Highest-set-bit</text>
+<text x="455.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">priority encoder</text>
+<polyline points="299,183 328,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="328,183 318.95248336780037,187.25939465066 318.95248336780037,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polygon points="612,146 867,161.54 867,204.46 612,220" fill="#e9e5fb" stroke="#294a67" stroke-width="2"/>
+<text x="739.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Round / shift /</text>
+<text x="739.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">clamp to INT8</text>
+<polyline points="583,183 612,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="612,183 602.9524833678004,187.25939465066 602.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="896" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1023.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Pack 16 bytes</text>
+<text x="1023.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">into one tile</text>
+<polyline points="867,183 896,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="896,183 886.9524833678004,187.25939465066 886.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polygon points="1180,146 1435,161.54 1435,204.46 1180,220" fill="#e9e5fb" stroke="#294a67" stroke-width="2"/>
+<text x="1307.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Select tile and</text>
+<text x="1307.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">read weight ROM</text>
+<polyline points="1151,183 1180,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1180,183 1170.9524833678004,187.25939465066 1170.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="44" y="261" width="270" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="179.0" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Small circuit</text>
+<rect x="314" y="261" width="565" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="596.5" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">What it does</text>
+<rect x="879" y="261" width="585" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1171.5" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Concrete detail</text>
+<rect x="44" y="300" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="329.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Absolute-value circuit</text>
+<rect x="314" y="300" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="329.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Turn each signed activation into a nonnegative magnitude.</text>
+<rect x="879" y="300" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="318.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Its sign selects x or -x. Only magnitudes are used to choose the</text>
+<text x="891" y="340.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">scale.</text>
+<rect x="44" y="359" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="388.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Comparator + max register</text>
+<rect x="314" y="359" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="388.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Replace the running maximum if the new magnitude is larger.</text>
+<rect x="879" y="359" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="377.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">A comparator controls a hold-or-replace MUX. Q_SCAN examines all</text>
+<text x="891" y="399.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">32 or 128 inputs.</text>
+<rect x="44" y="418" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="447.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Priority encoder</text>
+<rect x="314" y="418" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="436.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Encode the position of the most significant set bit in the</text>
+<text x="326" y="458.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">maximum.</text>
+<rect x="879" y="418" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="436.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">max_abs=1000 has highest bit 9. The RTL chooses</text>
+<text x="891" y="458.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">shift=max(0,9-6)=3.</text>
+<rect x="44" y="477" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="506.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Shifter + clamp</text>
+<rect x="314" y="477" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="495.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Round and arithmetic-shift the signed activation; saturate to</text>
+<text x="326" y="517.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">[-127,127].</text>
+<rect x="879" y="477" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="495.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">With shift=3, x=-17 becomes (-17+4) &gt;&gt;&gt; 3 = -2. Clamp prevents</text>
+<text x="891" y="517.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">wraparound.</text>
+<rect x="44" y="536" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="565.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Pack register + tile MUX</text>
+<rect x="314" y="536" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="554.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Collect sixteen 8-bit values into one 128-bit word; select one</text>
+<text x="326" y="576.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">tile for the MAC.</text>
+<rect x="879" y="536" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="554.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Q_PACK pushes one byte per clock. Byte 0 occupies bits [7:0].</text>
+<text x="891" y="576.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">The tile index selects the complete word.</text>
+<rect x="44" y="595" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="624.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Decoder + address adder</text>
+<rect x="314" y="595" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="613.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Use stage, output row and tile index to select the weight ROM</text>
+<text x="326" y="635.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">address.</text>
+<rect x="879" y="595" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="613.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Address = base + row × tiles_per_row + tile. For 2 or 8 tiles,</text>
+<text x="891" y="635.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">the row multiply is a shift.</text>
+<rect x="44" y="654" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="683.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">ROM bank select</text>
+<rect x="314" y="654" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="672.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Prepend the model profile bit to the weight and coefficient</text>
+<text x="326" y="694.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">addresses.</text>
+<rect x="879" y="654" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="672.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">SW[9] is latched at start, so changing it mid-inference cannot</text>
+<text x="891" y="694.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">change the active bank.</text>
+<text x="44" y="747.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">Q_SCAN and Q_PACK are controller states. The individual circuits above implement their calculations.</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1510 927" width="1510" height="927">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V2.5  Build the keypad and display from simple circuits</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">This is a separate datapath. The inference controller supplies only the output byte, its valid pulse and the mode flags.</text>
+<rect x="44" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="171.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Switches and</text>
+<text x="171.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">active-low keys</text>
+<rect x="328" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="455.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Synchronize,</text>
+<text x="455.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">debounce, pulse</text>
+<polyline points="299,183 328,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="328,183 318.95248336780037,187.25939465066 318.95248336780037,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="612" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="739.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Store prompt /</text>
+<text x="739.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">store result bytes</text>
+<polyline points="583,183 612,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="612,183 602.9524833678004,187.25939465066 602.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polygon points="896,146 1151,161.54 1151,204.46 896,220" fill="#e9e5fb" stroke="#294a67" stroke-width="2"/>
+<text x="1023.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Byte MUXes and</text>
+<text x="1023.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">7-seg decoders</text>
+<polyline points="867,183 896,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="896,183 886.9524833678004,187.25939465066 886.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polygon points="1180,146 1435,161.54 1435,204.46 1180,220" fill="#e9e5fb" stroke="#294a67" stroke-width="2"/>
+<text x="1307.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Preview / story</text>
+<text x="1307.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">frame MUX → HEX</text>
+<polyline points="1151,183 1180,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1180,183 1170.9524833678004,187.25939465066 1170.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="44" y="261" width="270" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="179.0" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Small circuit</text>
+<rect x="314" y="261" width="565" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="596.5" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">What it does</text>
+<rect x="879" y="261" width="585" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1171.5" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Concrete detail</text>
+<rect x="44" y="300" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="329.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Synchronizer + counter</text>
+<rect x="314" y="300" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="318.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Two flip-flops sample key levels. A counter requires 5 ms of</text>
+<text x="326" y="340.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">stability for KEY0–KEY2.</text>
+<rect x="879" y="300" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="318.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">A rising press event is detected from the new debounced level</text>
+<text x="891" y="340.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">and its previous value.</text>
+<rect x="44" y="359" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="388.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Prompt register write</text>
+<rect x="314" y="359" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="377.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">A valid KEY0 event decodes the current prompt count as the</text>
+<text x="326" y="399.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">write address.</text>
+<rect x="879" y="359" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="377.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">The lower seven switch bits form the ASCII byte. The prompt has</text>
+<text x="891" y="399.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">at most 48 bytes.</text>
+<rect x="44" y="418" width="270" height="48" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="442.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Result register write</text>
+<rect x="314" y="418" width="565" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="442.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">The received counter selects the next of sixteen byte slots.</text>
+<rect x="879" y="418" width="585" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="442.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">A new output byte is written only when char_valid is asserted.</text>
+<rect x="44" y="466" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="484.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Offset counter + six byte</text>
+<text x="56" y="506.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">MUXes</text>
+<rect x="314" y="466" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="495.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Compute six consecutive positions with wrap modulo 22.</text>
+<rect x="879" y="466" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="484.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Select result bytes at positions 0–15; select a space at</text>
+<text x="891" y="506.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">positions 16–21.</text>
+<rect x="44" y="525" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="554.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">ASCII and hex decoders</text>
+<rect x="314" y="525" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="543.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Produce the seven active-low segment signals for one character</text>
+<text x="326" y="565.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">or hex digit.</text>
+<rect x="879" y="525" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="543.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">In preview, HEX5 shows the glyph, HEX3:2 the prompt length and</text>
+<text x="891" y="565.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">HEX1:0 the switch byte.</text>
+<rect x="44" y="584" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="613.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Frame MUX</text>
+<rect x="314" y="584" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="602.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Select the whole preview frame when done=0 and the</text>
+<text x="326" y="624.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">six-character window when done=1.</text>
+<rect x="879" y="584" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="602.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">The paused bit freezes the window counter. The segment decoders</text>
+<text x="891" y="624.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">continue showing the same frame.</text>
+<text x="44" y="677.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">SW[9] selects the model. LED9 indicates done; LED8 means busy before completion and paused after completion.</text>
+</svg>

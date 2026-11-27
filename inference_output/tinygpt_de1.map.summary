@@ -1,0 +1,17 @@
+Analysis & Synthesis Status : Successful - Thu Nov 19 11:09:08 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : tinygpt_de1
+Top-level Entity Name : tinygpt_de1
+Family : Cyclone V
+Logic utilization (in ALMs) : N/A
+Total registers : 6664
+Total pins : 67
+Total virtual pins : 0
+Total block memory bits : 804,048
+Total DSP Blocks : 19
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0
+Total DLLs : 0

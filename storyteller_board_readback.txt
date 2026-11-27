@@ -1,0 +1,59 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Thu Nov 19 11:14:05 2026
+Info: Command: quartus_stp -t read_board_inference.tcl
+Testing DE-SoC [USB-1] / @2: 5CSE(BA5|MA5)/5CSTFD5D5/.. (0x02D120DD)
+PASS profile=0 prompt=Once continuation={ upon a time, th} cycles=120227 time=2.405 ms hex=2075706f6e20612074696d652c207468
+PASS profile=0 prompt={One day} continuation={, a little bear } cycles=129254 time=2.585 ms hex=2c2061206c6974746c65206265617220
+PASS profile=0 prompt={The little dog} continuation={ and said, "I wa} cycles=150317 time=3.006 ms hex=20616e6420736169642c202249207761
+PASS profile=0 prompt={Lily found a} continuation={ big the bird sa} cycles=144299 time=2.886 ms hex=20626967207468652062697264207361
+PASS profile=0 prompt={A dragon lost} continuation={ to the bird sai} cycles=147308 time=2.946 ms hex=20746f20746865206269726420736169
+PASS profile=0 prompt={In the forest} continuation={ and said, "I wa} cycles=147308 time=2.946 ms hex=20616e6420736169642c202249207761
+PASS profile=0 prompt=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA continuation={nnna time, they } cycles=252623 time=5.052 ms hex=6e6e6e612074696d652c207468657920
+PASS profile=0 prompt=the continuation={ bird said, "I w} cycles=117218 time=2.344 ms hex=206269726420736169642c2022492077
+PASS profile=0 prompt={I w} continuation={ant to the bird } cycles=117218 time=2.344 ms hex=616e7420746f20746865206269726420
+PASS profile=0 prompt={He i} continuation={s mom and said, } cycles=120227 time=2.405 ms hex=73206d6f6d20616e6420736169642c20
+PASS profile=0 prompt={The dragon} continuation={e the bird the b} cycles=138281 time=2.766 ms hex=65207468652062697264207468652062
+PASS profile=0 prompt={A little robot} continuation={ the bird said, } cycles=150317 time=3.006 ms hex=20746865206269726420736169642c20
+PASS profile=0 prompt={The moon} continuation={ the ball and sa} cycles=132263 time=2.645 ms hex=207468652062616c6c20616e64207361
+PASS profile=0 prompt={A fox} continuation={ was a big tree } cycles=123236 time=2.465 ms hex=20776173206120626967207472656520
+PASS profile=0 prompt={A little robot baked} continuation={ and said, "I wa} cycles=168371 time=3.367 ms hex=20616e6420736169642c202249207761
+PASS profile=0 prompt={At night, the bats} continuation={ and said, "I wa} cycles=162353 time=3.247 ms hex=20616e6420736169642c202249207761
+PASS profile=1 prompt=Once continuation={ upon a time, th} cycles=120227 time=2.405 ms hex=2075706f6e20612074696d652c207468
+PASS profile=1 prompt={One day} continuation={, a star fell in} cycles=129254 time=2.585 ms hex=2c206120737461722066656c6c20696e
+PASS profile=1 prompt={The little dog} continuation={ found a hat the} cycles=150317 time=3.006 ms hex=20666f756e6420612068617420746865
+PASS profile=1 prompt={Lily found a} continuation={ crown. It fit h} cycles=144299 time=2.886 ms hex=2063726f776e2e204974206669742068
+PASS profile=1 prompt={A dragon lost} continuation={ his crown. A du} cycles=147308 time=2.946 ms hex=206869732063726f776e2e2041206475
+PASS profile=1 prompt={In the forest} continuation={, a mouse a libr} cycles=147308 time=2.946 ms hex=2c2061206d6f7573652061206c696272
+PASS profile=1 prompt=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA continuation={n felt her the w} cycles=252623 time=5.052 ms hex=6e2066656c7420686572207468652077
+PASS profile=1 prompt=the continuation={ duck wore a hat} cycles=117218 time=2.344 ms hex=206475636b20776f7265206120686174
+PASS profile=1 prompt={I w} continuation={ill find a star } cycles=117218 time=2.344 ms hex=696c6c2066696e642061207374617220
+PASS profile=1 prompt={He i} continuation={s a small frog w} cycles=120227 time=2.405 ms hex=73206120736d616c6c2066726f672077
+PASS profile=1 prompt={The dragon} continuation={ forgot his fire} cycles=138281 time=2.766 ms hex=20666f72676f74206869732066697265
+PASS profile=1 prompt={A little robot} continuation={ wore a cape. Th} cycles=150317 time=3.006 ms hex=20776f7265206120636170652e205468
+PASS profile=1 prompt={The moon} continuation={ winked at me. I} cycles=132263 time=2.645 ms hex=2077696e6b6564206174206d652e2049
+PASS profile=1 prompt={A fox} continuation={ made a wish. Hi} cycles=123236 time=2.465 ms hex=206d616465206120776973682e204869
+PASS profile=1 prompt={A little robot baked} continuation={ a pie. The went} cycles=168371 time=3.367 ms hex=2061207069652e205468652077656e74
+PASS profile=1 prompt={At night, the bats} continuation={ ran a tiny rad } cycles=162353 time=3.247 ms hex=2072616e20612074696e792072616420
+PASS 32 FPGA continuations matched the fixed-point Python reference
+Info (23030): Evaluation of Tcl script read_board_inference.tcl was successful
+Info: Quartus Prime Signal Tap was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4583 megabytes
+    Info: Processing ended: Thu Nov 19 11:14:08 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:02

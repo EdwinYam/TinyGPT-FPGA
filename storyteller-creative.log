@@ -1,0 +1,9 @@
+{"step": 0, "validation": {"char_perplexity": 3.8591809474992314, "accuracy": 0.589202880859375, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 2.9123566211964387, "accuracy": 0.6690848214285714, "evaluated_characters": 3584}}
+step 1000: loss 2.060
+{"step": 1200, "validation": {"char_perplexity": 4.1783407789240075, "accuracy": 0.567413330078125, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 3.1814189811914524, "accuracy": 0.6473214285714286, "evaluated_characters": 3584}}
+step 2000: loss 1.947
+{"step": 2400, "validation": {"char_perplexity": 4.184927102706576, "accuracy": 0.567840576171875, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 3.166773902471594, "accuracy": 0.6540178571428571, "evaluated_characters": 3584}}
+step 3000: loss 2.023
+{"step": 3600, "validation": {"char_perplexity": 4.1120442101565216, "accuracy": 0.57537841796875, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 3.083695528448019, "accuracy": 0.6632254464285714, "evaluated_characters": 3584}}
+step 4000: loss 1.752
+{"step": 4800, "validation": {"char_perplexity": 4.11162666277386, "accuracy": 0.57342529296875, "evaluated_characters": 32768}, "short_prefix": {"char_perplexity": 3.106155236296193, "accuracy": 0.6609933035714286, "evaluated_characters": 3584}}

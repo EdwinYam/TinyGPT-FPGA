@@ -1,0 +1,334 @@
+<sld_project_info>
+  <project>
+    <hash md5_digest_80b="b62474f08793972efaf7"/>
+  </project>
+  <file_info>
+    <file device="5CSEMA5F31C6" path="tinygpt_de1.sof" usercode="0xFFFFFFFF"/>
+  </file_info>
+  <hub_info hub_ir_width="5" ir_width="4" node_addr_width="2" node_count="2"/>
+  <node_info>
+    <node hpath="altsource_probe:debug_io" instance_id="0" mfg_id="110" node_id="9" sld_node_info="0x486E00" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="TGPT"/>
+        <parameter name="probe_width" type="dec" value="192"/>
+        <parameter name="source_width" type="dec" value="11"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="story[0]"/>
+        <port name="probe[1]" source="story[1]"/>
+        <port name="probe[2]" source="story[2]"/>
+        <port name="probe[3]" source="story[3]"/>
+        <port name="probe[4]" source="story[4]"/>
+        <port name="probe[5]" source="story[5]"/>
+        <port name="probe[6]" source="story[6]"/>
+        <port name="probe[7]" source="story[7]"/>
+        <port name="probe[8]" source="story[8]"/>
+        <port name="probe[9]" source="story[9]"/>
+        <port name="probe[10]" source="story[10]"/>
+        <port name="probe[11]" source="story[11]"/>
+        <port name="probe[12]" source="story[12]"/>
+        <port name="probe[13]" source="story[13]"/>
+        <port name="probe[14]" source="story[14]"/>
+        <port name="probe[15]" source="story[15]"/>
+        <port name="probe[16]" source="story[16]"/>
+        <port name="probe[17]" source="story[17]"/>
+        <port name="probe[18]" source="story[18]"/>
+        <port name="probe[19]" source="story[19]"/>
+        <port name="probe[20]" source="story[20]"/>
+        <port name="probe[21]" source="story[21]"/>
+        <port name="probe[22]" source="story[22]"/>
+        <port name="probe[23]" source="story[23]"/>
+        <port name="probe[24]" source="story[24]"/>
+        <port name="probe[25]" source="story[25]"/>
+        <port name="probe[26]" source="story[26]"/>
+        <port name="probe[27]" source="story[27]"/>
+        <port name="probe[28]" source="story[28]"/>
+        <port name="probe[29]" source="story[29]"/>
+        <port name="probe[30]" source="story[30]"/>
+        <port name="probe[31]" source="story[31]"/>
+        <port name="probe[32]" source="story[32]"/>
+        <port name="probe[33]" source="story[33]"/>
+        <port name="probe[34]" source="story[34]"/>
+        <port name="probe[35]" source="story[35]"/>
+        <port name="probe[36]" source="story[36]"/>
+        <port name="probe[37]" source="story[37]"/>
+        <port name="probe[38]" source="story[38]"/>
+        <port name="probe[39]" source="story[39]"/>
+        <port name="probe[40]" source="story[40]"/>
+        <port name="probe[41]" source="story[41]"/>
+        <port name="probe[42]" source="story[42]"/>
+        <port name="probe[43]" source="story[43]"/>
+        <port name="probe[44]" source="story[44]"/>
+        <port name="probe[45]" source="story[45]"/>
+        <port name="probe[46]" source="story[46]"/>
+        <port name="probe[47]" source="story[47]"/>
+        <port name="probe[48]" source="story[48]"/>
+        <port name="probe[49]" source="story[49]"/>
+        <port name="probe[50]" source="story[50]"/>
+        <port name="probe[51]" source="story[51]"/>
+        <port name="probe[52]" source="story[52]"/>
+        <port name="probe[53]" source="story[53]"/>
+        <port name="probe[54]" source="story[54]"/>
+        <port name="probe[55]" source="story[55]"/>
+        <port name="probe[56]" source="story[56]"/>
+        <port name="probe[57]" source="story[57]"/>
+        <port name="probe[58]" source="story[58]"/>
+        <port name="probe[59]" source="story[59]"/>
+        <port name="probe[60]" source="story[60]"/>
+        <port name="probe[61]" source="story[61]"/>
+        <port name="probe[62]" source="story[62]"/>
+        <port name="probe[63]" source="story[63]"/>
+        <port name="probe[64]" source="story[64]"/>
+        <port name="probe[65]" source="story[65]"/>
+        <port name="probe[66]" source="story[66]"/>
+        <port name="probe[67]" source="story[67]"/>
+        <port name="probe[68]" source="story[68]"/>
+        <port name="probe[69]" source="story[69]"/>
+        <port name="probe[70]" source="story[70]"/>
+        <port name="probe[71]" source="story[71]"/>
+        <port name="probe[72]" source="story[72]"/>
+        <port name="probe[73]" source="story[73]"/>
+        <port name="probe[74]" source="story[74]"/>
+        <port name="probe[75]" source="story[75]"/>
+        <port name="probe[76]" source="story[76]"/>
+        <port name="probe[77]" source="story[77]"/>
+        <port name="probe[78]" source="story[78]"/>
+        <port name="probe[79]" source="story[79]"/>
+        <port name="probe[80]" source="story[80]"/>
+        <port name="probe[81]" source="story[81]"/>
+        <port name="probe[82]" source="story[82]"/>
+        <port name="probe[83]" source="story[83]"/>
+        <port name="probe[84]" source="story[84]"/>
+        <port name="probe[85]" source="story[85]"/>
+        <port name="probe[86]" source="story[86]"/>
+        <port name="probe[87]" source="story[87]"/>
+        <port name="probe[88]" source="story[88]"/>
+        <port name="probe[89]" source="story[89]"/>
+        <port name="probe[90]" source="story[90]"/>
+        <port name="probe[91]" source="story[91]"/>
+        <port name="probe[92]" source="story[92]"/>
+        <port name="probe[93]" source="story[93]"/>
+        <port name="probe[94]" source="story[94]"/>
+        <port name="probe[95]" source="story[95]"/>
+        <port name="probe[96]" source="story[96]"/>
+        <port name="probe[97]" source="story[97]"/>
+        <port name="probe[98]" source="story[98]"/>
+        <port name="probe[99]" source="story[99]"/>
+        <port name="probe[100]" source="story[100]"/>
+        <port name="probe[101]" source="story[101]"/>
+        <port name="probe[102]" source="story[102]"/>
+        <port name="probe[103]" source="story[103]"/>
+        <port name="probe[104]" source="story[104]"/>
+        <port name="probe[105]" source="story[105]"/>
+        <port name="probe[106]" source="story[106]"/>
+        <port name="probe[107]" source="story[107]"/>
+        <port name="probe[108]" source="story[108]"/>
+        <port name="probe[109]" source="story[109]"/>
+        <port name="probe[110]" source="story[110]"/>
+        <port name="probe[111]" source="story[111]"/>
+        <port name="probe[112]" source="story[112]"/>
+        <port name="probe[113]" source="story[113]"/>
+        <port name="probe[114]" source="story[114]"/>
+        <port name="probe[115]" source="story[115]"/>
+        <port name="probe[116]" source="story[116]"/>
+        <port name="probe[117]" source="story[117]"/>
+        <port name="probe[118]" source="story[118]"/>
+        <port name="probe[119]" source="story[119]"/>
+        <port name="probe[120]" source="story[120]"/>
+        <port name="probe[121]" source="story[121]"/>
+        <port name="probe[122]" source="story[122]"/>
+        <port name="probe[123]" source="story[123]"/>
+        <port name="probe[124]" source="story[124]"/>
+        <port name="probe[125]" source="story[125]"/>
+        <port name="probe[126]" source="story[126]"/>
+        <port name="probe[127]" source="story[127]"/>
+        <port name="probe[130]" source="command_last"/>
+        <port name="probe[131]" source="tinygpt_core:model|prompt_length[0]"/>
+        <port name="probe[132]" source="tinygpt_core:model|prompt_length[1]"/>
+        <port name="probe[133]" source="tinygpt_core:model|prompt_length[2]"/>
+        <port name="probe[134]" source="tinygpt_core:model|prompt_length[3]"/>
+        <port name="probe[135]" source="tinygpt_core:model|prompt_length[4]"/>
+        <port name="probe[136]" source="tinygpt_core:model|prompt_length[5]"/>
+        <port name="probe[137]" source="tinygpt_core:model|busy"/>
+        <port name="probe[138]" source="tinygpt_core:model|done"/>
+        <port name="probe[139]" source="received[0]"/>
+        <port name="probe[140]" source="received[1]"/>
+        <port name="probe[141]" source="received[2]"/>
+        <port name="probe[142]" source="received[3]"/>
+        <port name="probe[143]" source="received[4]"/>
+        <port name="probe[144]" source="busy_cycles[0]"/>
+        <port name="probe[145]" source="busy_cycles[1]"/>
+        <port name="probe[146]" source="busy_cycles[2]"/>
+        <port name="probe[147]" source="busy_cycles[3]"/>
+        <port name="probe[148]" source="busy_cycles[4]"/>
+        <port name="probe[149]" source="busy_cycles[5]"/>
+        <port name="probe[150]" source="busy_cycles[6]"/>
+        <port name="probe[151]" source="busy_cycles[7]"/>
+        <port name="probe[152]" source="busy_cycles[8]"/>
+        <port name="probe[153]" source="busy_cycles[9]"/>
+        <port name="probe[154]" source="busy_cycles[10]"/>
+        <port name="probe[155]" source="busy_cycles[11]"/>
+        <port name="probe[156]" source="busy_cycles[12]"/>
+        <port name="probe[157]" source="busy_cycles[13]"/>
+        <port name="probe[158]" source="busy_cycles[14]"/>
+        <port name="probe[159]" source="busy_cycles[15]"/>
+        <port name="probe[160]" source="busy_cycles[16]"/>
+        <port name="probe[161]" source="busy_cycles[17]"/>
+        <port name="probe[162]" source="busy_cycles[18]"/>
+        <port name="probe[163]" source="busy_cycles[19]"/>
+        <port name="probe[164]" source="busy_cycles[20]"/>
+        <port name="probe[165]" source="busy_cycles[21]"/>
+        <port name="probe[166]" source="busy_cycles[22]"/>
+        <port name="probe[167]" source="busy_cycles[23]"/>
+        <port name="probe[168]" source="busy_cycles[24]"/>
+        <port name="probe[169]" source="busy_cycles[25]"/>
+        <port name="probe[170]" source="busy_cycles[26]"/>
+        <port name="probe[171]" source="busy_cycles[27]"/>
+        <port name="probe[172]" source="busy_cycles[28]"/>
+        <port name="probe[173]" source="busy_cycles[29]"/>
+        <port name="probe[174]" source="busy_cycles[30]"/>
+        <port name="probe[175]" source="busy_cycles[31]"/>
+        <port name="source_clk" source="CLOCK_50"/>
+        <port name="jtag.bp.debug_io_raw_tck" source="jtag.bp.debug_io_raw_tck"/>
+        <port name="jtag.bp.debug_io_tdi" source="jtag.bp.debug_io_tdi"/>
+        <port name="jtag.bp.debug_io_usr1" source="jtag.bp.debug_io_usr1"/>
+        <port name="jtag.bp.debug_io_jtag_state_cdr" source="jtag.bp.debug_io_jtag_state_cdr"/>
+        <port name="jtag.bp.debug_io_jtag_state_sdr" source="jtag.bp.debug_io_jtag_state_sdr"/>
+        <port name="jtag.bp.debug_io_jtag_state_e1dr" source="jtag.bp.debug_io_jtag_state_e1dr"/>
+        <port name="jtag.bp.debug_io_jtag_state_udr" source="jtag.bp.debug_io_jtag_state_udr"/>
+        <port name="jtag.bp.debug_io_jtag_state_cir" source="jtag.bp.debug_io_jtag_state_cir"/>
+        <port name="jtag.bp.debug_io_jtag_state_uir" source="jtag.bp.debug_io_jtag_state_uir"/>
+        <port name="jtag.bp.debug_io_jtag_state_tlr" source="jtag.bp.debug_io_jtag_state_tlr"/>
+        <port name="jtag.bp.debug_io_clr" source="jtag.bp.debug_io_clr"/>
+        <port name="jtag.bp.debug_io_ena" source="jtag.bp.debug_io_ena"/>
+        <port name="jtag.bp.debug_io_ir_in_0_" source="jtag.bp.debug_io_ir_in_0_"/>
+        <port name="jtag.bp.debug_io_ir_in_1_" source="jtag.bp.debug_io_ir_in_1_"/>
+        <port name="jtag.bp.debug_io_ir_in_2_" source="jtag.bp.debug_io_ir_in_2_"/>
+        <port name="jtag.bp.debug_io_ir_in_3_" source="jtag.bp.debug_io_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="source[0]"/>
+        <port name="source[1]"/>
+        <port name="source[2]"/>
+        <port name="source[3]"/>
+        <port name="source[4]"/>
+        <port name="source[5]"/>
+        <port name="source[6]"/>
+        <port name="source[7]"/>
+        <port name="source[8]"/>
+        <port name="source[9]"/>
+        <port name="source[10]"/>
+        <port name="jtag.bp.debug_io_ir_out_0_"/>
+        <port name="jtag.bp.debug_io_ir_out_1_"/>
+        <port name="jtag.bp.debug_io_ir_out_2_"/>
+        <port name="jtag.bp.debug_io_ir_out_3_"/>
+        <port name="jtag.bp.debug_io_tdo"/>
+      </outputs>
+    </node>
+    <node hpath="altsource_probe:debug_display" instance_id="1" mfg_id="110" node_id="9" sld_node_info="0x486E01" version="0">
+      <parameters>
+        <parameter name="lpm_type" type="string" value="altsource_probe"/>
+        <parameter name="lpm_hint" type="string" value="UNUSED"/>
+        <parameter name="sld_auto_instance_index" type="string" value="YES"/>
+        <parameter name="sld_instance_index" type="dec" value="0"/>
+        <parameter name="SLD_NODE_INFO" type="dec" value="4746752"/>
+        <parameter name="sld_ir_width" type="dec" value="4"/>
+        <parameter name="instance_id" type="string" value="DISP"/>
+        <parameter name="probe_width" type="dec" value="48"/>
+        <parameter name="source_width" type="dec" value="0"/>
+        <parameter name="source_initial_value" type="string" value="0"/>
+        <parameter name="enable_metastability" type="string" value="NO"/>
+      </parameters>
+      <inputs>
+        <port name="probe[0]" source="story_marquee:marquee|frame[0]"/>
+        <port name="probe[1]" source="story_marquee:marquee|frame[1]"/>
+        <port name="probe[2]" source="story_marquee:marquee|frame[2]"/>
+        <port name="probe[3]" source="story_marquee:marquee|frame[3]"/>
+        <port name="probe[4]" source="story_marquee:marquee|frame[4]"/>
+        <port name="probe[5]" source="story_marquee:marquee|frame[5]"/>
+        <port name="probe[6]" source="story_marquee:marquee|frame[6]"/>
+        <port name="probe[7]" source="story_marquee:marquee|frame[7]"/>
+        <port name="probe[8]" source="story_marquee:marquee|frame[8]"/>
+        <port name="probe[9]" source="story_marquee:marquee|frame[9]"/>
+        <port name="probe[10]" source="story_marquee:marquee|frame[10]"/>
+        <port name="probe[11]" source="story_marquee:marquee|frame[11]"/>
+        <port name="probe[12]" source="story_marquee:marquee|frame[12]"/>
+        <port name="probe[13]" source="story_marquee:marquee|frame[13]"/>
+        <port name="probe[14]" source="story_marquee:marquee|frame[14]"/>
+        <port name="probe[15]" source="story_marquee:marquee|frame[15]"/>
+        <port name="probe[16]" source="story_marquee:marquee|frame[16]"/>
+        <port name="probe[17]" source="story_marquee:marquee|frame[17]"/>
+        <port name="probe[18]" source="story_marquee:marquee|frame[18]"/>
+        <port name="probe[19]" source="story_marquee:marquee|frame[19]"/>
+        <port name="probe[20]" source="story_marquee:marquee|frame[20]"/>
+        <port name="probe[21]" source="story_marquee:marquee|frame[21]"/>
+        <port name="probe[22]" source="story_marquee:marquee|frame[22]"/>
+        <port name="probe[23]" source="story_marquee:marquee|frame[23]"/>
+        <port name="probe[24]" source="story_marquee:marquee|frame[24]"/>
+        <port name="probe[25]" source="story_marquee:marquee|frame[25]"/>
+        <port name="probe[26]" source="story_marquee:marquee|frame[26]"/>
+        <port name="probe[27]" source="story_marquee:marquee|frame[27]"/>
+        <port name="probe[28]" source="story_marquee:marquee|frame[28]"/>
+        <port name="probe[29]" source="story_marquee:marquee|frame[29]"/>
+        <port name="probe[30]" source="story_marquee:marquee|frame[30]"/>
+        <port name="probe[31]" source="story_marquee:marquee|frame[31]"/>
+        <port name="probe[32]" source="story_marquee:marquee|frame[32]"/>
+        <port name="probe[33]" source="story_marquee:marquee|frame[33]"/>
+        <port name="probe[34]" source="story_marquee:marquee|frame[34]"/>
+        <port name="probe[35]" source="story_marquee:marquee|frame[35]"/>
+        <port name="probe[36]" source="story_marquee:marquee|frame[36]"/>
+        <port name="probe[37]" source="story_marquee:marquee|frame[37]"/>
+        <port name="probe[38]" source="story_marquee:marquee|frame[38]"/>
+        <port name="probe[39]" source="story_marquee:marquee|frame[39]"/>
+        <port name="probe[40]" source="story_marquee:marquee|frame[40]"/>
+        <port name="probe[41]" source="story_marquee:marquee|frame[41]"/>
+        <port name="probe[42]" source="story_marquee:marquee|offset[0]"/>
+        <port name="probe[43]" source="story_marquee:marquee|offset[1]"/>
+        <port name="probe[44]" source="story_marquee:marquee|offset[2]"/>
+        <port name="probe[45]" source="story_marquee:marquee|offset[3]"/>
+        <port name="probe[46]" source="story_marquee:marquee|offset[4]"/>
+        <port name="probe[47]" source="story_marquee:marquee|paused"/>
+        <port name="source_clk" source="CLOCK_50"/>
+        <port name="jtag.bp.debug_display_raw_tck" source="jtag.bp.debug_display_raw_tck"/>
+        <port name="jtag.bp.debug_display_tdi" source="jtag.bp.debug_display_tdi"/>
+        <port name="jtag.bp.debug_display_usr1" source="jtag.bp.debug_display_usr1"/>
+        <port name="jtag.bp.debug_display_jtag_state_cdr" source="jtag.bp.debug_display_jtag_state_cdr"/>
+        <port name="jtag.bp.debug_display_jtag_state_sdr" source="jtag.bp.debug_display_jtag_state_sdr"/>
+        <port name="jtag.bp.debug_display_jtag_state_e1dr" source="jtag.bp.debug_display_jtag_state_e1dr"/>
+        <port name="jtag.bp.debug_display_jtag_state_udr" source="jtag.bp.debug_display_jtag_state_udr"/>
+        <port name="jtag.bp.debug_display_jtag_state_cir" source="jtag.bp.debug_display_jtag_state_cir"/>
+        <port name="jtag.bp.debug_display_jtag_state_uir" source="jtag.bp.debug_display_jtag_state_uir"/>
+        <port name="jtag.bp.debug_display_jtag_state_tlr" source="jtag.bp.debug_display_jtag_state_tlr"/>
+        <port name="jtag.bp.debug_display_clr" source="jtag.bp.debug_display_clr"/>
+        <port name="jtag.bp.debug_display_ena" source="jtag.bp.debug_display_ena"/>
+        <port name="jtag.bp.debug_display_ir_in_0_" source="jtag.bp.debug_display_ir_in_0_"/>
+        <port name="jtag.bp.debug_display_ir_in_1_" source="jtag.bp.debug_display_ir_in_1_"/>
+        <port name="jtag.bp.debug_display_ir_in_2_" source="jtag.bp.debug_display_ir_in_2_"/>
+        <port name="jtag.bp.debug_display_ir_in_3_" source="jtag.bp.debug_display_ir_in_3_"/>
+      </inputs>
+      <outputs>
+        <port name="jtag.bp.debug_display_ir_out_0_"/>
+        <port name="jtag.bp.debug_display_ir_out_1_"/>
+        <port name="jtag.bp.debug_display_ir_out_2_"/>
+        <port name="jtag.bp.debug_display_ir_out_3_"/>
+        <port name="jtag.bp.debug_display_tdo"/>
+      </outputs>
+    </node>
+  </node_info>
+  <sld_infos>
+    <sld_info hpath="sld_hub:auto_hub|alt_sld_fab:\instrumentation_fabric_with_node_gen:instrumentation_fabric" library="alt_sld_fab" name="instrumentation_fabric">
+      <assignment_values>
+        <assignment_value text="QSYS_NAME alt_sld_fab HAS_SOPCINFO 1"/>
+      </assignment_values>
+      <parameters/>
+    </sld_info>
+  </sld_infos>
+</sld_project_info>

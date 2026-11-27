@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 850" width="1460" height="850">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V2A  GEMV 資料通路與課堂基本模塊</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">stage decoder 選參數範圍與結果寫入端。所有線性層共用同一組 16-lane GEMV。</text>
+<rect x="65" y="150" width="167" height="68" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="148.5" y="184.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">stage register</text>
+<rect x="320" y="150" width="192" height="68" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="416.0" y="184.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">stage decoder</text>
+<rect x="611" y="150" width="245" height="68" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="733.5" y="184.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">base / row_count / last_tile</text>
+<rect x="984" y="150" width="380" height="68" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1174.0" y="172.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">地址產生</text>
+<text x="1174.0" y="195.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">base + row × tiles_per_row + tile</text>
+<polyline points="232,184 320,184" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="320,184 310.95248336780037,188.25939465066 310.95248336780037,179.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="512,184 611,184" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="611,184 601.9524833678004,188.25939465066 601.9524833678004,179.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="856,184 984,184" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="984,184 974.9524833678004,188.25939465066 974.9524833678004,179.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="984" y="285" width="380" height="70" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1174.0" y="308.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">模型 ROM</text>
+<text x="1174.0" y="331.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">{selected_profile, address}</text>
+<polyline points="1174,218 1174,285" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1174,285 1169.74060534934,275.95248336780037 1178.25939465066,275.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="65" y="285" width="296" height="70" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="213.0" y="308.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">Q_SCAN / Q_PACK</text>
+<text x="213.0" y="331.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">max → priority encoder → shift</text>
+<polygon points="425,285 603,299.7 603,340.3 425,355" fill="#e9e5fb" stroke="#294a67" stroke-width="2"/>
+<text x="514.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">tile 選擇 MUX</text>
+<polyline points="361,320 425,320" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="425,320 415.95248336780037,324.25939465066 415.95248336780037,315.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="688" y="285" width="210" height="70" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="793.0" y="308.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">16 × signed multiplier</text>
+<text x="793.0" y="331.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">＋加法樹</text>
+<polyline points="603,320 688,320" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="688,320 678.9524833678004,324.25939465066 678.9524833678004,315.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="646" y="304.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">16 × INT8</text>
+<polyline points="984,320 898,320" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="898,320 907.0475166321996,315.74060534934 907.0475166321996,324.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="938" y="304.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">ROM 權重</text>
+<rect x="689" y="432" width="209" height="72" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="793.5" y="456.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">32-bit 加法器</text>
+<text x="793.5" y="479.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">acc + tile_sum</text>
+<polygon points="561,432 360,447.12 360,488.88 561,504" fill="#e9e5fb" stroke="#294a67" stroke-width="2"/>
+<text x="460.5" y="458.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">first_tile MUX</text>
+<text x="460.5" y="478.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#17304a">首塊直入／其餘累加</text>
+<rect x="65" y="432" width="179" height="72" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="154.5" y="468.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">INT32 acc register</text>
+<polyline points="793,355 793,432" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="793,432 788.7406053493401,422.95248336780037 797.2593946506599,422.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="688,460 561,460" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="561,460 570.0475166321996,455.74060534934 570.0475166321996,464.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="360,468 244,468" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="244,468 253.04751663219963,463.74060534934 253.04751663219963,472.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="154,504 154,544 793,544 793,504" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="793,504 797.2593946506599,513.0475166321996 788.7406053493401,513.0475166321996" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="480" y="562.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">acc 回饋到加法器</text>
+<polyline points="730,355 730,390 577,390 577,449 561,449" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="561,449 570.0475166321996,444.74060534934 570.0475166321996,453.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="648" y="378.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">tile_sum 直通</text>
+<rect x="978" y="432" width="386" height="72" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1171.0" y="456.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">row_sum register</text>
+<text x="1171.0" y="479.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">tile_valid &amp;&amp; last_tile</text>
+<polyline points="294,468 294,404 1170,404 1170,432" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1170,432 1165.74060534934,422.95248336780037 1174.25939465066,422.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="1016" y="390.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">next_sum</text>
+<rect x="1039" y="610" width="325" height="63" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1201.5" y="641.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">乘 per-row scale、移位、加 bias</text>
+<polyline points="1170,504 1170,610" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1170,610 1165.74060534934,600.9524833678004 1174.25939465066,600.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="695" y="610" width="220" height="63" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="805.0" y="630.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">寫入端 decoder</text>
+<text x="805.0" y="653.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">DEMUX 概念</text>
+<polyline points="1039,642 915,642" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="915,642 924.0475166321996,637.7406053493401 924.0475166321996,646.2593946506599" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="55" y="743" width="260" height="54" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="185.0" y="770.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#17304a">QKV → query / KV</text>
+<polyline points="805,673 805,713 185,713 185,743" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="185,743 180.74060534934,733.9524833678004 189.25939465066,733.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="350" y="743" width="260" height="54" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="480.0" y="770.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#17304a">PROJECT / DOWN → hidden</text>
+<polyline points="805,673 805,713 480,713 480,743" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="480,743 475.74060534934,733.9524833678004 484.25939465066,733.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="645" y="743" width="260" height="54" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="775.0" y="770.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#17304a">UP → act</text>
+<polyline points="805,673 805,713 775,713 775,743" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="775,743 770.7406053493401,733.9524833678004 779.2593946506599,733.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="940" y="743" width="260" height="54" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="1070.0" y="770.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#17304a">LOGITS → compare / best</text>
+<polyline points="805,673 805,713 1070,713 1070,743" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1070,743 1065.74060534934,733.9524833678004 1074.25939465066,733.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="49" y="828.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#465f79">RTL 使用 case(stage) 與 write-enable 選寫入端。此處 DEMUX 是教學等效圖。</text>
+</svg>

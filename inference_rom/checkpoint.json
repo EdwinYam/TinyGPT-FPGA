@@ -1,0 +1,10 @@
+{
+  "general": {
+    "checkpoint": "runs\\storyteller\\step_32000.pt",
+    "sha256": "1b9213e8c069114c51855251d68659fc35050b7f253afd16af812bab9a95da87"
+  },
+  "creative": {
+    "checkpoint": "runs\\storyteller_demo\\step_08000.pt",
+    "sha256": "6b1e0fb31de212ef1622a7865ffa0c0adef5a07d4412caaa0dc3c46fbff881f4"
+  }
+}

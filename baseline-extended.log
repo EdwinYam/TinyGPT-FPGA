@@ -1,0 +1,136 @@
+baseline step 1/8000, loss 4.860
+baseline step 250/8000, loss 2.291
+baseline step 500/8000, loss 2.125
+baseline step 750/8000, loss 1.824
+baseline step 1000/8000, loss 1.778
+baseline step 1250/8000, loss 1.731
+baseline step 1500/8000, loss 1.494
+baseline step 1750/8000, loss 1.597
+baseline step 2000/8000, loss 1.702
+baseline step 2250/8000, loss 1.597
+baseline step 2500/8000, loss 1.580
+baseline step 2750/8000, loss 1.454
+baseline step 3000/8000, loss 1.517
+baseline step 3250/8000, loss 1.492
+baseline step 3500/8000, loss 1.520
+baseline step 3750/8000, loss 1.463
+baseline step 4000/8000, loss 1.306
+baseline step 4250/8000, loss 1.577
+baseline step 4500/8000, loss 1.518
+baseline step 4750/8000, loss 1.413
+baseline step 5000/8000, loss 1.410
+baseline step 5250/8000, loss 1.450
+baseline step 5500/8000, loss 1.527
+baseline step 5750/8000, loss 1.447
+baseline step 6000/8000, loss 1.522
+baseline step 6250/8000, loss 1.421
+baseline step 6500/8000, loss 1.424
+baseline step 6750/8000, loss 1.469
+baseline step 7000/8000, loss 1.494
+baseline step 7250/8000, loss 1.465
+baseline step 7500/8000, loss 1.602
+baseline step 7750/8000, loss 1.503
+baseline step 8000/8000, loss 1.497
+{
+  "settings": {
+    "config": "baseline",
+    "steps": 8000,
+    "batch_size": 16,
+    "threads": 4,
+    "seed": 535,
+    "output": "runs\\extended"
+  },
+  "torch": "2.15.0+cpu",
+  "parameters": 18912,
+  "train_corpus_chars": 3933415,
+  "validation_corpus_chars": 491088,
+  "training_seconds": 85.2,
+  "results": {
+    "fp32": {
+      "char_perplexity": 4.17415717857852,
+      "accuracy": 0.5673828125,
+      "evaluated_characters": 32768,
+      "samples": [
+        {
+          "prompt": "Once",
+          "greedy_16": " upon a time, th",
+          "greedy_80": " upon a time, the bird the bird the saw the bird the saw the bird the store. The",
+          "top8_80": " uper to fly have birdled, ther. He was wasee the was a need, a big were came an"
+        },
+        {
+          "prompt": "One day",
+          "greedy_16": ", a big the tree",
+          "greedy_80": ", a big the tree was a big the bird the saw the store. They was a big the tree w",
+          "top8_80": ", and stas for hother. The sky was a friendly, she saw thing to the trees to pla"
+        },
+        {
+          "prompt": "The little dog",
+          "greedy_16": " to the bird the",
+          "greedy_80": " to the bird the bird the saw the bird the saw the bird the store. They was a bi",
+          "top8_80": " to plarks named to play and the dog for wight was she shared the day had a frie"
+        },
+        {
+          "prompt": "Lily found a",
+          "greedy_16": "nd sad. They was",
+          "greedy_80": "nd sad. They was a big the box the saw the store. They was a big the tree was a ",
+          "top8_80": "nd pon the pon a time, ther stone, the beet. She took to plack and the box. They"
+        },
+        {
+          "prompt": "A dragon lost",
+          "greedy_16": " and the bird th",
+          "greedy_80": " and the bird the bird the saw the bird the saw the bird the store. They was a b",
+          "top8_80": " and the was a move to the show the breas tasted things. He took to the cary was"
+        },
+        {
+          "prompt": "In the forest",
+          "greedy_16": " and the bird th",
+          "greedy_80": " and the bird the bird the saw the bird the saw the bird the store. They was a b",
+          "top8_80": " and the was a move to the show the breas tasted things. He took to the cary was"
+        }
+      ]
+    },
+    "int8_weights_simulated": {
+      "char_perplexity": 4.184869419851273,
+      "accuracy": 0.56695556640625,
+      "evaluated_characters": 32768,
+      "samples": [
+        {
+          "prompt": "Once",
+          "greedy_16": " upon a time, th",
+          "greedy_80": " upon a time, the big the tree was a big the tree was a big the bird the bird th",
+          "top8_80": " upon and scared. He tree, but and the bushoute box. They alwaved to seen to the"
+        },
+        {
+          "prompt": "One day",
+          "greedy_16": ", a big the big ",
+          "greedy_80": ", a big the big the bird the box the box the ball the big the bird the bird the ",
+          "top8_80": ", and stas for hother. The sky was a room agon the becaused happy to seen to the"
+        },
+        {
+          "prompt": "The little dog",
+          "greedy_16": " to the big the ",
+          "greedy_80": " to the big the tree was a big the tree was a big the bird the bird the bird the",
+          "top8_80": " to be warind and he box and this was a plath. It dog the want to be car of was "
+        },
+        {
+          "prompt": "Lily found a",
+          "greedy_16": "nd sad. They was",
+          "greedy_80": "nd sad. They was a big the box the saw the bird the bird the bird the bird the b",
+          "top8_80": "nd decide! You his them tras. They want to din't share would. They day was a big"
+        },
+        {
+          "prompt": "A dragon lost",
+          "greedy_16": " and the big the",
+          "greedy_80": " and the big the tree was a big the tree was a big the bird the bird the bird th",
+          "top8_80": " and the was a move secoled. They all day drucks when to plack and the back on t"
+        },
+        {
+          "prompt": "In the forest",
+          "greedy_16": " to the bird the",
+          "greedy_80": " to the bird the saw the big the box the saw a big the bird the bird the bird th",
+          "top8_80": " toy. They parked to box and the to the want to the carry. Tim saw a stach happy"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1510 929" width="1510" height="929">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V2.3  Accumulate a row, apply its scale and add bias</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">A row can span multiple tiles. The MAC publishes a row result only on the last valid tile.</text>
+<rect x="44" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="171.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">INT32 tile_sum</text>
+<text x="171.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">+ previous acc</text>
+<polygon points="328,146 583,161.54 583,204.46 328,220" fill="#e9e5fb" stroke="#294a67" stroke-width="2"/>
+<text x="455.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">first_tile MUX</text>
+<text x="455.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">new sum or add</text>
+<polyline points="299,183 328,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="328,183 318.95248336780037,187.25939465066 318.95248336780037,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="612" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="739.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Accumulator and</text>
+<text x="739.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">row output register</text>
+<polyline points="583,183 612,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="612,183 602.9524833678004,187.25939465066 602.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="896" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1023.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Row scale</text>
+<text x="1023.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">multiplier + shift</text>
+<polyline points="867,183 896,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="896,183 886.9524833678004,187.25939465066 886.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="1180" y="146" width="255" height="74" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1307.5" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Signed bias</text>
+<text x="1307.5" y="194.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">adder</text>
+<polyline points="1151,183 1180,183" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1180,183 1170.9524833678004,187.25939465066 1170.9524833678004,178.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="44" y="261" width="270" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="179.0" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Small circuit</text>
+<rect x="314" y="261" width="565" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="596.5" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">What it does</text>
+<rect x="879" y="261" width="585" height="39" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1171.5" y="280.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#17304a">Concrete detail</text>
+<rect x="44" y="300" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="329.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">INT32 adder</text>
+<rect x="314" y="300" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="318.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Add the current tile contribution to the previous accumulator</text>
+<text x="326" y="340.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">value.</text>
+<rect x="879" y="300" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="318.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">After tile 0 gives -4, tile 1 contributing +9 produces the row</text>
+<text x="891" y="340.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">sum +5.</text>
+<rect x="44" y="359" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="388.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">First-tile MUX</text>
+<rect x="314" y="359" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="377.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Choose the current tile sum on the first tile; otherwise</text>
+<text x="326" y="399.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">choose the adder result.</text>
+<rect x="879" y="359" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="377.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Starting a new row discards the previous row&#x27;s accumulator</text>
+<text x="891" y="399.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">without an extra clear cycle.</text>
+<rect x="44" y="418" width="270" height="48" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="442.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Accumulator register</text>
+<rect x="314" y="418" width="565" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="442.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Capture next_sum whenever tile_valid is high.</text>
+<rect x="879" y="418" width="585" height="48" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="442.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">A bubble holds the accumulator. Reset clears it.</text>
+<rect x="44" y="466" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="495.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Row register + valid FF</text>
+<rect x="314" y="466" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="484.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Capture next_sum when tile_valid &amp;&amp; last_tile. Register that</text>
+<text x="326" y="506.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">condition as row_valid.</text>
+<rect x="879" y="466" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="484.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">The row data stays available after the pulse. The controller</text>
+<text x="891" y="506.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">moves from G_SCALE to G_STORE.</text>
+<rect x="44" y="525" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="554.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Scale multiplier + shifter</text>
+<rect x="314" y="525" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="543.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Multiply by the row&#x27;s fixed-point weight scale; round and</text>
+<text x="326" y="565.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">shift by 20-activation_shift.</text>
+<rect x="879" y="525" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="543.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">For row_sum=5, stored scale=262144 (=0.25 in Q20), and</text>
+<text x="891" y="565.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">activation_shift=3, the shifted result is 10.</text>
+<rect x="44" y="584" width="270" height="59" rx="12" fill="#f5f9fd" stroke="#294a67" stroke-width="2"/>
+<text x="56" y="613.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Bias adder</text>
+<rect x="314" y="584" width="565" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="326" y="602.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Add that output row&#x27;s signed bias in the common Q10 activation</text>
+<text x="326" y="624.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">units.</text>
+<rect x="879" y="584" width="585" height="59" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="891" y="602.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">A bias of -2 integer Q10 units changes the example from 10 to 8</text>
+<text x="891" y="624.5" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">(8/1024 in real units).</text>
+<text x="44" y="677.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">The scale multiplier result is registered before shift and bias. This separates the arithmetic across two core states.</text>
+</svg>

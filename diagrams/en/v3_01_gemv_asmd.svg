@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 1120" width="1420" height="1120">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V3  GEMV scheduler — ASMD</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">Rectangles are states, diamonds are tests, and green rounded boxes are conditional register transfers on that clock edge.</text>
+<rect x="516" y="135" width="388" height="50" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="160.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">Entry from Q_PACK: row=0, tile=0</text>
+<rect x="516" y="211" width="388" height="63" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="231.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">G_FETCH</text>
+<text x="710.0" y="253.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Register ROM tile and row coefficients</text>
+<polyline points="710,185 710,211" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,211 705.7406053493401,201.95248336780037 714.2593946506599,201.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="516" y="308" width="388" height="66" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="330.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">G_SEND</text>
+<text x="710.0" y="352.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Assert tile_valid; update MAC</text>
+<polyline points="710,274 710,308" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,308 705.7406053493401,298.95248336780037 714.2593946506599,298.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<polygon points="710.0,405 834,446.0 710.0,487 586,446.0" fill="#fff2ce" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="446.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#17304a">Last tile?</text>
+<polyline points="710,374 710,405" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,405 705.7406053493401,395.95248336780037 714.2593946506599,395.95248336780037" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="159" y="421" width="248" height="51" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="283.0" y="446.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#17304a">tile ← tile + 1</text>
+<polyline points="586,446 407,446" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="407,446 416.04751663219963,441.74060534934 416.04751663219963,450.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="496.5" y="434.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">no</text>
+<polyline points="159,446 105,446 105,244 516,244" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="516,244 506.95248336780037,248.25939465066 506.95248336780037,239.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="516" y="525" width="388" height="59" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="543.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">G_SCALE</text>
+<text x="710.0" y="565.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Wait for registered row_valid</text>
+<polyline points="710,487 710,525" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,525 705.7406053493401,515.9524833678004 714.2593946506599,515.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="735" y="506.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">yes</text>
+<polygon points="710.0,617 834,658.0 710.0,699 586,658.0" fill="#fff2ce" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="658.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#17304a">row_valid?</text>
+<polyline points="710,584 710,617" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,617 705.7406053493401,607.9524833678004 714.2593946506599,607.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="834,658 1071,658 1071,555 904,555" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="904,555 913.0475166321996,550.7406053493401 913.0475166321996,559.2593946506599" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="952" y="641.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">no / wait</text>
+<rect x="477" y="729" width="466" height="54" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="756.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#17304a">scaled_sum ← row_sum × weight_scale</text>
+<polyline points="710,699 710,729" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,729 705.7406053493401,719.9524833678004 714.2593946506599,719.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="735" y="713.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">yes</text>
+<rect x="516" y="814" width="388" height="70" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="838.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">G_STORE</text>
+<text x="710.0" y="860.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Round, shift, add bias and route result</text>
+<polyline points="710,783 710,814" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,814 705.7406053493401,804.9524833678004 714.2593946506599,804.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<polygon points="710.0,913 834,956.5 710.0,1000 586,956.5" fill="#fff2ce" stroke="#294a67" stroke-width="2"/>
+<text x="710.0" y="956.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#17304a">Last row?</text>
+<polyline points="710,884 710,913" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710,913 705.7406053493401,903.9524833678004 714.2593946506599,903.9524833678004" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="145" y="930" width="260" height="52" rx="16" fill="#e0f4e9" stroke="#294a67" stroke-width="2"/>
+<text x="275.0" y="956.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#17304a">row ← row + 1; tile ← 0</text>
+<polyline points="586,956 405,956" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="405,956 414.04751663219963,951.7406053493401 414.04751663219963,960.2593946506599" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="495.5" y="944.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">no</text>
+<polyline points="145,956 62,956 62,228 516,228" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="516,228 506.95248336780037,232.25939465066 506.95248336780037,223.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="1010" y="929" width="343" height="53" rx="20" fill="#eef2f6" stroke="#294a67" stroke-width="2"/>
+<text x="1181.5" y="955.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="15" font-weight="400" fill="#17304a">Dispatch by stage (see V1.3)</text>
+<polyline points="834,956 1010,956" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1010,956 1000.9524833678004,960.2593946506599 1000.9524833678004,951.7406053493401" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="922.0" y="944.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">yes</text>
+<text x="44" y="1064.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">Read the state box, then all its attached decisions and transfers before crossing into the next state.</text>
+</svg>

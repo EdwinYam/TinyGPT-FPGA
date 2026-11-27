@@ -1,0 +1,23 @@
+Reading pref.tcl
+
+# 2020.1
+
+# vsim -c -onfinish exit work.tinygpt_core_tb -do "run -all" 
+# Start time: 08:09:54 on Nov 19,2026
+# Loading sv_std.std
+# Loading work.tinygpt_core_tb
+# Loading work.tinygpt_core
+# Loading work.gemv_mac16
+# Loading work.attention_divider
+# run -all
+# PASS Once, 16 characters, 120227 cycles
+# PASS One day, 16 characters, 129254 cycles
+# PASS The little dog, 16 characters, 150317 cycles
+# PASS Lily found a, 16 characters, 144299 cycles
+# PASS A dragon lost, 16 characters, 147308 cycles
+# PASS In the forest, 16 characters, 147308 cycles
+# PASS AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA, 16 characters, 252623 cycles
+# ** Note: $finish    : rtl/tinygpt_core_tb.sv(60)
+#    Time: 21829360 ns  Iteration: 1  Instance: /tinygpt_core_tb
+# End time: 08:10:22 on Nov 19,2026, Elapsed time: 0:00:28
+# Errors: 0, Warnings: 0

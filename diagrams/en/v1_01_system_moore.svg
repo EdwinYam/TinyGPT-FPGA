@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 790" width="1480" height="790">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="45.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="32" font-weight="700" fill="#17304a">V1.1  System controller — Moore view</text>
+<text x="43" y="88.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="400" fill="#465f79">Observable UI modes come from the registered busy, done and paused flags. Key events are transition inputs.</text>
+<rect x="55" y="151" width="273" height="108" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="191.5" y="182.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">INPUT</text>
+<text x="191.5" y="205.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">LED9:8 = 00</text>
+<text x="191.5" y="228.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">Input preview</text>
+<rect x="417" y="151" width="273" height="108" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="553.5" y="182.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">INFER</text>
+<text x="553.5" y="205.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">LED9:8 = 01</text>
+<text x="553.5" y="228.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">Input preview</text>
+<rect x="779" y="151" width="273" height="108" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="915.5" y="182.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">SCROLL</text>
+<text x="915.5" y="205.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">LED9:8 = 10</text>
+<text x="915.5" y="228.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">Six-character window</text>
+<rect x="1141" y="151" width="273" height="108" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1277.5" y="182.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">PAUSED</text>
+<text x="1277.5" y="205.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">LED9:8 = 11</text>
+<text x="1277.5" y="228.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#17304a">Hold window</text>
+<polyline points="328,204 417,204" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="417,204 407.95248336780037,208.25939465066 407.95248336780037,199.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="373" y="187.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">start</text>
+<polyline points="690,204 779,204" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="779,204 769.9524833678004,208.25939465066 769.9524833678004,199.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="734" y="187.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">done</text>
+<polyline points="1052,189 1141,189" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1141,189 1131.9524833678004,193.25939465066 1131.9524833678004,184.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="1096" y="171.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">pause</text>
+<polyline points="1141,227 1052,227" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1052,227 1061.0475166321996,222.74060534934 1061.0475166321996,231.25939465066" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="1096" y="246.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">resume</text>
+<polyline points="105,259 105,295 272,295 272,259" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="272,259 276.25939465066,268.04751663219963 267.74060534934,268.04751663219963" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="188" y="317.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">append a valid ASCII byte</text>
+<text x="450" y="305.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">Reset returns every mode to INPUT. Start requires a nonempty prompt.</text>
+<text x="55" y="370.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#176a77">Inference supervisor — macro-state view</text>
+<rect x="55" y="409" width="234" height="75" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="172.0" y="435.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">IDLE</text>
+<text x="172.0" y="457.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Capture input</text>
+<rect x="336" y="409" width="234" height="75" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="453.0" y="435.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">PREFILL</text>
+<text x="453.0" y="457.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Embedding / LN / QKV</text>
+<polyline points="289,447 336,447" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="336,447 326.95248336780037,451.25939465066 326.95248336780037,442.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="617" y="409" width="234" height="75" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="734.0" y="435.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">ATTEND</text>
+<text x="734.0" y="457.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Cached K and V</text>
+<polyline points="570,447 617,447" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="617,447 607.9524833678004,451.25939465066 607.9524833678004,442.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="898" y="409" width="234" height="75" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1015.0" y="435.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">PROJECT</text>
+<text x="1015.0" y="457.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Projection / FFN / head</text>
+<polyline points="851,447 898,447" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="898,447 888.9524833678004,451.25939465066 888.9524833678004,442.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<rect x="1179" y="409" width="234" height="75" rx="0" fill="#e6f1fc" stroke="#294a67" stroke-width="2"/>
+<text x="1296.0" y="435.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">EMIT</text>
+<text x="1296.0" y="457.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#17304a">Publish next byte</text>
+<polyline points="1132,447 1179,447" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1179,447 1169.9524833678004,451.25939465066 1169.9524833678004,442.74060534934" fill="#294a67" stroke="none" stroke-width="2"/>
+<polyline points="1280,484 1280,555 453,555 453,484" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="453,484 457.25939465066,493.04751663219963 448.74060534934,493.04751663219963" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="866" y="536.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">output count &lt; 16: append byte to context, run one new position</text>
+<polyline points="1340,484 1340,633 172,633 172,484" fill="none" stroke="#294a67" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="172,484 176.25939465066,493.04751663219963 167.74060534934,493.04751663219963" fill="#294a67" stroke="none" stroke-width="2"/>
+<text x="755" y="615.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#176a77">16th byte: set done and clear busy</text>
+<text x="55" y="701.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">PREFILL initially scans the whole prompt. Later iterations reuse the KV cache and compute only the new position.</text>
+<text x="55" y="735.0" text-anchor="start" dominant-baseline="central" font-family="Microsoft JhengHei, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#465f79">The core has 27 actual RTL states; the named macro-states on this page summarize their roles.</text>
+</svg>

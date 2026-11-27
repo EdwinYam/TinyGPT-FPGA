@@ -1,0 +1,339 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/wiixb/Documents/UW_2026_Fall/EEP_535/lab4/tinygpt
+valtsource_probe
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1795115265
+!i10b 1
+!s100 a2;2JHYEldHn83H2K]9Qo0
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I4RBhZ;Ye10C?fI8e]N@PH3
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+Z5 w1795115265
+Z6 8rtl/tinygpt_de1_tb.sv
+Z7 Frtl/tinygpt_de1_tb.sv
+!i122 7
+L0 104 10
+Z8 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z9 !s108 1795115265.000000
+!s107 rtl/tinygpt_de1_tb.sv|rtl/tinygpt_core_tb.sv|rtl/tinygpt_de1.sv|rtl/story_marquee.sv|rtl/ascii_seg7.sv|rtl/seg7.sv|rtl/tinygpt_core.sv|rtl/attention_divider.sv|rtl/gemv_mac16.sv|
+Z10 !s90 -sv|rtl/gemv_mac16.sv|rtl/attention_divider.sv|rtl/tinygpt_core.sv|rtl/seg7.sv|rtl/ascii_seg7.sv|rtl/story_marquee.sv|rtl/tinygpt_de1.sv|rtl/tinygpt_core_tb.sv|rtl/tinygpt_de1_tb.sv|
+!i113 1
+o-sv
+Z11 tCvgOpt 0
+vascii_seg7
+R1
+R2
+!i10b 1
+!s100 dLgoCLcQZHng]?aiS9I1o0
+R3
+IPzoBEKb3`a7gnISXbOjR]2
+R4
+S1
+R0
+Z12 w1795111132
+8rtl/ascii_seg7.sv
+Frtl/ascii_seg7.sv
+!i122 7
+L0 2 45
+R8
+r1
+!s85 0
+31
+R9
+Z13 !s107 rtl/tinygpt_de1_tb.sv|rtl/tinygpt_core_tb.sv|rtl/tinygpt_de1.sv|rtl/story_marquee.sv|rtl/ascii_seg7.sv|rtl/seg7.sv|rtl/tinygpt_core.sv|rtl/attention_divider.sv|rtl/gemv_mac16.sv|
+R10
+!i113 1
+o-sv
+R11
+vattention_divider
+R1
+R2
+!i10b 1
+!s100 YlTj6UH[X@3=MNlkb7OMJ1
+R3
+I58=RLP3M=c2idQYPHig5:3
+R4
+S1
+R0
+w1795104229
+8rtl/attention_divider.sv
+Frtl/attention_divider.sv
+!i122 7
+L0 1 41
+R8
+r1
+!s85 0
+31
+R9
+R13
+R10
+!i113 1
+o-sv
+R11
+vgemv_mac16
+R1
+R2
+!i10b 1
+!s100 ghS1a1MjAnFSeJP3MD9S[3
+R3
+IdKBP07]Co>0nS42V0IRQJ2
+R4
+S1
+R0
+w1795103316
+8rtl/gemv_mac16.sv
+Frtl/gemv_mac16.sv
+!i122 7
+L0 1 57
+R8
+r1
+!s85 0
+31
+R9
+R13
+R10
+!i113 1
+o-sv
+R11
+vgemv_mac16_tb
+R1
+Z14 !s110 1795103351
+!i10b 1
+!s100 z5`324Ldhmbd>2]IlDg<K1
+R3
+I6mS3?<L?3Q[SXPQ;VVzdF2
+R4
+S1
+R0
+w1795102996
+8rtl/gemv_mac16_tb.sv
+Frtl/gemv_mac16_tb.sv
+!i122 2
+L0 2 59
+R8
+r1
+!s85 0
+31
+Z15 !s108 1795103351.000000
+Z16 !s107 rtl/qkv_board_test_tb.sv|rtl/qkv_board_test.sv|rtl/gemv_mac16_tb.sv|rtl/gemv_mac16.sv|
+Z17 !s90 -sv|+define+QKV_SIM|rtl/gemv_mac16.sv|rtl/gemv_mac16_tb.sv|rtl/qkv_board_test.sv|rtl/qkv_board_test_tb.sv|
+!i113 1
+o-sv
+Z18 !s92 -sv +define+QKV_SIM
+R11
+vqkv_board_test
+R1
+R14
+!i10b 1
+!s100 X6oDcI7D=zD6di4j^T5W_3
+R3
+I^hR^7`0iZ1jdI>McjQijj0
+R4
+S1
+R0
+w1795103214
+8rtl/qkv_board_test.sv
+Frtl/qkv_board_test.sv
+!i122 2
+L0 1 80
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 1
+o-sv
+R18
+R11
+vqkv_board_test_tb
+R1
+R14
+!i10b 1
+!s100 W>jB@M5=eA8znjEVJ]2A41
+R3
+IGA^m^EM8HI;3]d^Tbffe`0
+R4
+S1
+R0
+w1795103249
+8rtl/qkv_board_test_tb.sv
+Frtl/qkv_board_test_tb.sv
+!i122 2
+L0 2 24
+R8
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 1
+o-sv
+R18
+R11
+vseg7
+R1
+R2
+!i10b 1
+!s100 ``QY`W=eQ]RneKP]R[I`=0
+R3
+ICDSVT<^GdOfI2_dRV42>f3
+R4
+S1
+R0
+w1794814887
+8rtl/seg7.sv
+Frtl/seg7.sv
+!i122 7
+L0 3 23
+R8
+r1
+!s85 0
+31
+R9
+R13
+R10
+!i113 1
+o-sv
+R11
+vstory_marquee
+R1
+R2
+!i10b 1
+!s100 `PAH;^bSk4;DH`Ma[T4nk0
+R3
+IzMBfIm2Y];31^jAh?X[<J1
+R4
+S1
+R0
+R12
+8rtl/story_marquee.sv
+Frtl/story_marquee.sv
+!i122 7
+L0 2 40
+R8
+r1
+!s85 0
+31
+R9
+R13
+R10
+!i113 1
+o-sv
+R11
+vtinygpt_core
+R1
+R2
+!i10b 1
+!s100 MS3nM3GABE?^f4oUFbNSA0
+R3
+Ik?n_z`[2ZG@7RB9eIG`UM3
+R4
+S1
+R0
+Z19 w1795115223
+8rtl/tinygpt_core.sv
+Frtl/tinygpt_core.sv
+!i122 7
+L0 1 424
+R8
+r1
+!s85 0
+31
+R9
+R13
+R10
+!i113 1
+o-sv
+R11
+vtinygpt_core_tb
+R1
+R2
+!i10b 1
+!s100 1CDQe3j_gNhKZ<Di4CL353
+R3
+IkkRE@f3Ul337;ai?C=0J?1
+R4
+S1
+R0
+R5
+8rtl/tinygpt_core_tb.sv
+Frtl/tinygpt_core_tb.sv
+!i122 7
+L0 2 77
+R8
+r1
+!s85 0
+31
+R9
+R13
+R10
+!i113 1
+o-sv
+R11
+vtinygpt_de1
+R1
+R2
+!i10b 1
+!s100 NlmiljE38S[7B2C?@4N8R3
+R3
+If7Tc8>iV0iLQ8VRZ8i4A<0
+R4
+S1
+R0
+R19
+8rtl/tinygpt_de1.sv
+Frtl/tinygpt_de1.sv
+!i122 7
+L0 1 108
+R8
+r1
+!s85 0
+31
+R9
+R13
+R10
+!i113 1
+o-sv
+R11
+vtinygpt_de1_tb
+R1
+R2
+!i10b 1
+!s100 B8h6kT[Oa94zTnaADZ^Ef1
+R3
+IS3dZ;1Fbf`aRZFB<O5QWU3
+R4
+S1
+R0
+R5
+R6
+R7
+!i122 7
+L0 2 100
+R8
+r1
+!s85 0
+31
+R9
+R13
+R10
+!i113 1
+o-sv
+R11

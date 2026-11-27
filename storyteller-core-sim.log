@@ -1,0 +1,48 @@
+Reading pref.tcl
+
+# 2020.1
+
+# vsim -c -onfinish exit work.tinygpt_core_tb -do "run -all" 
+# Start time: 11:07:58 on Nov 19,2026
+# Loading sv_std.std
+# Loading work.tinygpt_core_tb
+# Loading work.tinygpt_core
+# Loading work.gemv_mac16
+# Loading work.attention_divider
+# run -all
+# PASS profile=0 Once, 16 characters, 120227 cycles
+# PASS profile=0 One day, 16 characters, 129254 cycles
+# PASS profile=0 The little dog, 16 characters, 150317 cycles
+# PASS profile=0 Lily found a, 16 characters, 144299 cycles
+# PASS profile=0 A dragon lost, 16 characters, 147308 cycles
+# PASS profile=0 In the forest, 16 characters, 147308 cycles
+# PASS profile=0 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA, 16 characters, 252623 cycles
+# PASS profile=0 the, 16 characters, 117218 cycles
+# PASS profile=0 I w, 16 characters, 117218 cycles
+# PASS profile=0 He i, 16 characters, 120227 cycles
+# PASS profile=0 The dragon, 16 characters, 138281 cycles
+# PASS profile=0 A little robot, 16 characters, 150317 cycles
+# PASS profile=0 The moon, 16 characters, 132263 cycles
+# PASS profile=0 A fox, 16 characters, 123236 cycles
+# PASS profile=0 A little robot baked, 16 characters, 168371 cycles
+# PASS profile=0 At night, the bats, 16 characters, 162353 cycles
+# PASS profile=1 Once, 16 characters, 120227 cycles
+# PASS profile=1 One day, 16 characters, 129254 cycles
+# PASS profile=1 The little dog, 16 characters, 150317 cycles
+# PASS profile=1 Lily found a, 16 characters, 144299 cycles
+# PASS profile=1 A dragon lost, 16 characters, 147308 cycles
+# PASS profile=1 In the forest, 16 characters, 147308 cycles
+# PASS profile=1 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA, 16 characters, 252623 cycles
+# PASS profile=1 the, 16 characters, 117218 cycles
+# PASS profile=1 I w, 16 characters, 117218 cycles
+# PASS profile=1 He i, 16 characters, 120227 cycles
+# PASS profile=1 The dragon, 16 characters, 138281 cycles
+# PASS profile=1 A little robot, 16 characters, 150317 cycles
+# PASS profile=1 The moon, 16 characters, 132263 cycles
+# PASS profile=1 A fox, 16 characters, 123236 cycles
+# PASS profile=1 A little robot baked, 16 characters, 168371 cycles
+# PASS profile=1 At night, the bats, 16 characters, 162353 cycles
+# ** Note: $finish    : rtl/tinygpt_core_tb.sv(76)
+#    Time: 92842560 ns  Iteration: 1  Instance: /tinygpt_core_tb
+# End time: 11:10:07 on Nov 19,2026, Elapsed time: 0:02:09
+# Errors: 0, Warnings: 0

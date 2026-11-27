@@ -1,0 +1,136 @@
+target step 1/8000, loss 4.848
+target step 250/8000, loss 2.135
+target step 500/8000, loss 1.851
+target step 750/8000, loss 1.595
+target step 1000/8000, loss 1.530
+target step 1250/8000, loss 1.486
+target step 1500/8000, loss 1.291
+target step 1750/8000, loss 1.429
+target step 2000/8000, loss 1.507
+target step 2250/8000, loss 1.421
+target step 2500/8000, loss 1.367
+target step 2750/8000, loss 1.251
+target step 3000/8000, loss 1.258
+target step 3250/8000, loss 1.281
+target step 3500/8000, loss 1.287
+target step 3750/8000, loss 1.218
+target step 4000/8000, loss 1.101
+target step 4250/8000, loss 1.329
+target step 4500/8000, loss 1.268
+target step 4750/8000, loss 1.173
+target step 5000/8000, loss 1.166
+target step 5250/8000, loss 1.188
+target step 5500/8000, loss 1.267
+target step 5750/8000, loss 1.183
+target step 6000/8000, loss 1.260
+target step 6250/8000, loss 1.136
+target step 6500/8000, loss 1.124
+target step 6750/8000, loss 1.249
+target step 7000/8000, loss 1.295
+target step 7250/8000, loss 1.216
+target step 7500/8000, loss 1.305
+target step 7750/8000, loss 1.226
+target step 8000/8000, loss 1.222
+{
+  "settings": {
+    "config": "target",
+    "steps": 8000,
+    "batch_size": 16,
+    "threads": 4,
+    "seed": 535,
+    "output": "runs\\extended"
+  },
+  "torch": "2.15.0+cpu",
+  "parameters": 112384,
+  "train_corpus_chars": 3933415,
+  "validation_corpus_chars": 491088,
+  "training_seconds": 192.7,
+  "results": {
+    "fp32": {
+      "char_perplexity": 3.1482402023989775,
+      "accuracy": 0.64459228515625,
+      "evaluated_characters": 32768,
+      "samples": [
+        {
+          "prompt": "Once",
+          "greedy_16": " upon a time, th",
+          "greedy_80": " upon a time, there was a little boy named Tim. They were very happy and said, \"",
+          "top8_80": " upon a time. The dog lived in her toys, a tand trick in their hands. They saw a"
+        },
+        {
+          "prompt": "One day",
+          "greedy_16": ", Tim was so exc",
+          "greedy_80": ", Tim was so excited to her the box. He saw a big box toy took the bird and said",
+          "top8_80": ", a little girl named Tim's toys. The bird thought it was sorry. They saw a big "
+        },
+        {
+          "prompt": "The little dog",
+          "greedy_16": " was very happy ",
+          "greedy_80": " was very happy and said, \"I look at the bird and said, \"I love you will to the ",
+          "top8_80": " was very happy to teat their boxs. They dept to have a frieen with a streen toy"
+        },
+        {
+          "prompt": "Lily found a",
+          "greedy_16": " big tree and sa",
+          "greedy_80": " big tree and said, \"I look at the bird, you can to the park and said, \"Thank yo",
+          "top8_80": " big treen bug surprise. He thost was so hands eached the magical hands. They le"
+        },
+        {
+          "prompt": "A dragon lost",
+          "greedy_16": ". They were so h",
+          "greedy_80": ". They were so happy to the bird and said, \"Thank you, can you to play with your",
+          "top8_80": ". They played together and started to play again. Tim was sorry. They were very "
+        },
+        {
+          "prompt": "In the forest",
+          "greedy_16": ". They were so h",
+          "greedy_80": ". They were so happy to the bird and said, \"Thank you, can you to play with your",
+          "top8_80": "ing, the little girl curious and had many flappy. Tim was sorry. They sad and hi"
+        }
+      ]
+    },
+    "int8_weights_simulated": {
+      "char_perplexity": 3.148704470354195,
+      "accuracy": 0.64447021484375,
+      "evaluated_characters": 32768,
+      "samples": [
+        {
+          "prompt": "Once",
+          "greedy_16": " upon a time, th",
+          "greedy_80": " upon a time, there was a little boy named Tim. Tim was sad because he was so ha",
+          "top8_80": " upon a time. The dog lived to see that colld her back to that the park in the s"
+        },
+        {
+          "prompt": "One day",
+          "greedy_16": ", Tim was so hap",
+          "greedy_80": ", Tim was so happy to play with his friends. They were scared and said, \"Thank y",
+          "top8_80": ", a little girl named Tim's toys. The pirty talked at the magic. They saw a big "
+        },
+        {
+          "prompt": "The little dog",
+          "greedy_16": " was very happy ",
+          "greedy_80": " was very happy and said, \"I love you can to the park and said, \"I love you to p",
+          "top8_80": " way togeb her mom the sticks. He had a great tendow the toys and the park to bu"
+        },
+        {
+          "prompt": "Lily found a",
+          "greedy_16": " big tree and sa",
+          "greedy_80": " big tree and said, \"I look at the bird and said, \"Thank you, can you to play wi",
+          "top8_80": " big tree?\" said Sam she asked her toys. She said to the parrk outside to the sk"
+        },
+        {
+          "prompt": "A dragon lost",
+          "greedy_16": ". They were so h",
+          "greedy_80": ". They were so happy to the bird and said, \"Thank you, can you to play with your",
+          "top8_80": ". They played together and started to play again. Tim was sorry. They were very "
+        },
+        {
+          "prompt": "In the forest",
+          "greedy_16": ". They were so h",
+          "greedy_80": ". They were so happy to the bird and said, \"Thank you, can you to play with your",
+          "top8_80": "ing, the fish windower. The dog was scared. It is or toys, big and his mom said,"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Thu Nov 19 08:15:34 2026
+Info: Command: quartus_stp -t read_board_inference.tcl
+Testing DE-SoC [USB-1] / @2: 5CSE(BA5|MA5)/5CSTFD5D5/.. (0x02D120DD)
+PASS prompt=Once continuation={ upon a time, th} cycles=120227 time=2.405 ms hex=2075706f6e20612074696d652c207468
+PASS prompt={One day} continuation={, a big the big } cycles=129254 time=2.585 ms hex=2c206120626967207468652062696720
+PASS prompt={The little dog} continuation={ to the big the } cycles=150317 time=3.006 ms hex=20746f20746865206269672074686520
+PASS prompt={Lily found a} continuation={nd sad. They was} cycles=144299 time=2.886 ms hex=6e64207361642e205468657920776173
+PASS prompt={A dragon lost} continuation={ and the big the} cycles=147308 time=2.946 ms hex=20616e64207468652062696720746865
+PASS prompt={In the forest} continuation={ and the big the} cycles=147308 time=2.946 ms hex=20616e64207468652062696720746865
+PASS prompt=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA continuation={ nde the box the} cycles=252623 time=5.052 ms hex=206e64652074686520626f7820746865
+PASS 7 FPGA continuations matched the fixed-point Python reference
+Info (23030): Evaluation of Tcl script read_board_inference.tcl was successful
+Info: Quartus Prime Signal Tap was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4583 megabytes
+    Info: Processing ended: Thu Nov 19 08:15:36 2026
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:01
