@@ -1,0 +1,2 @@
+method,top1_count,top5_count,mean_cos,mean_KL
+awq_fixed,13,21,0.881065,0.902202

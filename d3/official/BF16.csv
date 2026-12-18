@@ -1,0 +1,5 @@
+method,top1_count,top5_count,mean_cos,mean_KL
+official/BF16_A16_24,24,24,0.999983,0.000093
+official/BF16_A16_64,64,64,0.999992,0.000066
+official/BF16_A8_24,2,2,0.628521,4.760861
+official/BF16_A8_64,4,12,0.644838,3.783084

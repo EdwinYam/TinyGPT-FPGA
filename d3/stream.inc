@@ -1,0 +1,88 @@
+// Control: base and length in 32-byte words, then start. All jobs are
+// multiples of 16 beats. Writes are packed in order into one DDR beat.
+logic [24:0] base,limit,issued,got,wrptr;
+logic [5:0] last_group,group_idx;
+logic busy,pending,half,fire,eor;
+logic [2:0] subword;
+logic [255:0] packdata,lo;
+logic [511:0] vec;
+logic [1023:0] act;
+logic [31:0] cycles,rows,checksum,macgroups;
+wire stall,dv;
+wire [255:0] data;
+wire start=wr && addr==0 && !busy && !pending;
+wire reading=busy && issued<limit && (issued-got)<256;
+wire [24:0] wordaddr=25'h0800000+(pending ? wrptr : (base+issued));
+wire hostwait=pending || (busy && wr);
+wire signed [31:0] dot;
+wire done;
+logic [31:0] results[0:16383];
+// Programmable 38 x 128 activation bytes; JTAG writes 32 bits at a time.
+logic [1023:0] vectors[0:37];
+always_ff @(posedge clk) begin
+ if(wr && !hostwait && addr[31:16]==16'h0002 && addr[12:7]<38)
+    vectors[addr[12:7]][addr[6:2]*32+:32]<=wd;
+ act<=vectors[group_idx];
+end
+mac128 u(clk,!boot[7]||start,fire,eor,vec,act,dot,done);
+always_ff @(posedge clk) begin
+ if(done) results[rows[13:0]]<=dot;
+ memdata<=results[addr[15:2]];
+ rv<=rd;sel<=addr[16];
+ case(addr[5:2])
+ 0:status<=32'h4d414331;
+ 1:status<=busy;
+ 2:status<=cycles;
+ 3:status<=rows;
+ 4:status<=got;
+ 5:status<=wrptr;
+ 6:status<=checksum;
+ 7:status<=macgroups;
+ 8:status<=issued;
+ 9:status<=subword;
+ default:status<=0;
+ endcase
+ if(!boot[7]) begin
+  busy<=0;pending<=0;wrptr<=0;subword<=0;fire<=0;group_idx<=0;
+  rows<=0;cycles<=0;checksum<=0;issued<=0;got<=0;macgroups<=0;half<=0;
+ end else begin
+  fire<=0;
+  if(pending && !stall) begin pending<=0;wrptr<=wrptr+1'b1;end
+  if(wr && !hostwait) begin
+   case(addr)
+    4:base<=wd[24:0];
+    8:limit<=wd[24:0];
+    12:last_group<=wd[5:0];
+    16:begin wrptr<=wd[24:0];subword<=0;checksum<=0;end
+    default:if(addr[31:28]==4'h2 && (&be)) begin
+     packdata[subword*32+:32]<=wd;subword<=subword+1'b1;
+     checksum<=checksum+wd;
+     if(subword==7) pending<=1;
+    end
+   endcase
+  end
+  if(start) begin
+   busy<=1;issued<=0;got<=0;rows<=0;cycles<=0;half<=0;group_idx<=0;macgroups<=0;
+  end else if(busy) begin
+   cycles<=cycles+1;
+   if(reading && !stall) issued<=issued+16;
+   if(dv) begin
+    got<=got+1'b1;half<=!half;
+    if(!half) lo<=data;
+    else begin
+     vec<={data,lo};fire<=1;eor<=group_idx==last_group;
+     group_idx<=group_idx==last_group ? 0 : group_idx+1'b1;
+     macgroups<=macgroups+1'b1;
+    end
+   end
+   if(done) begin
+    rows<=rows+1'b1;
+    if(got==limit && !fire && group_idx==0 && finalpipe[8]) busy<=0;
+   end
+  end
+ end
+end
+logic [8:0] finalpipe;
+always_ff @(posedge clk)
+ if(start || !boot[7]) finalpipe<=0;
+ else finalpipe<={finalpipe[7:0],fire && got==limit};

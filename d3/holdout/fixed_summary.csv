@@ -1,0 +1,2 @@
+method,top1_count,top5_count,mean_cos,mean_KL
+holdout/awq_fixed,11,33,0.868159,1.171287

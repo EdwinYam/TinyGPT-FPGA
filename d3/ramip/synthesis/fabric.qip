@@ -1,0 +1,10 @@
+set_instance_assignment -name HPS_LOCATION HPSINTERFACECLOCKSRESETS_X52_Y78_N111 -entity memsys_ARM_A9_HPS_fpga_interfaces -to clocks_resets
+set_instance_assignment -name HPS_LOCATION HPSINTERFACEDBGAPB_X52_Y80_N111 -entity memsys_ARM_A9_HPS_fpga_interfaces -to debug_apb
+set_instance_assignment -name HPS_LOCATION HPSINTERFACESTMEVENT_X52_Y42_N111 -entity memsys_ARM_A9_HPS_fpga_interfaces -to stm_event
+set_instance_assignment -name HPS_LOCATION HPSINTERFACETPIUTRACE_X52_Y39_N111 -entity memsys_ARM_A9_HPS_fpga_interfaces -to tpiu
+set_instance_assignment -name HPS_LOCATION HPSINTERFACEBOOTFROMFPGA_X52_Y74_N111 -entity memsys_ARM_A9_HPS_fpga_interfaces -to boot_from_fpga
+set_instance_assignment -name HPS_LOCATION HPSINTERFACEFPGA2HPS_X52_Y45_N111 -entity memsys_ARM_A9_HPS_fpga_interfaces -to fpga2hps
+set_instance_assignment -name HPS_LOCATION HPSINTERFACEHPS2FPGA_X52_Y47_N111 -entity memsys_ARM_A9_HPS_fpga_interfaces -to hps2fpga
+set_instance_assignment -name HPS_LOCATION HPSINTERFACEFPGA2SDRAM_X52_Y53_N111 -entity memsys_ARM_A9_HPS_fpga_interfaces -to f2sdram
+set_global_assignment -library "memsys" -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) "submodules/memsys_ARM_A9_HPS_fpga_interfaces.sv"]
+set_global_assignment -library "memsys" -name SDC_FILE [file join $::quartus(qip_path) "submodules/memsys_ARM_A9_HPS_fpga_interfaces.sdc"]

@@ -1,0 +1,29 @@
+﻿Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Sat Dec 12 21:19:18 2026
+Info: Command: quartus_stp -t read_board_marquee.tcl
+Testing DE-SoC [USB-1] / @2: 5CSE(BA5|MA5)/5CSTFD5D5/.. (0x02D120DD)
+PASS profile=0 prompt=Once continuation={ upon a time, there was } cycles=191667 time=3.833 ms hex=2075706f6e20612074696d652c2074686572652077617320
+PASS 1 FPGA continuations matched the fixed-point Python reference
+PASS FPGA HEX frames: offset 1 -> 2, paused at 2, resumed at 4
+Info (23030): Evaluation of Tcl script read_board_marquee.tcl was successful
+Info: Quartus Prime Signal Tap was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4573 megabytes
+    Info: Processing ended: Sat Dec 12 21:19:21 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:01

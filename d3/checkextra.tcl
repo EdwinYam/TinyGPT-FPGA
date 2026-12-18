@@ -1,0 +1,17 @@
+source ../qwen_fpga/ddr_probe/dap.tcl
+apselect 1
+if {([rd 0x80110088]&1)==0} {error "ARM running"}
+apselect 0
+set f [open extra.bin rb]
+set n 0
+foreach p {0 4 51200 59392 65536 1507328 1572864 1576448 4194304 38904256 548732924} {
+ seek $f $p
+ binary scan [read $f 4] i x
+ set got [rd [expr {0x1f000000+$p}]]
+ if {$got!=($x&0xffffffff)} {error "mismatch $p $got $x"}
+ incr n
+}
+close $f
+puts "PASS DDR samples=$n [status]"
+finish
+

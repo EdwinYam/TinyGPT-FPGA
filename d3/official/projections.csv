@@ -1,0 +1,11 @@
+method,top1_count,top5_count,mean_cos,mean_KL
+official/AWQ_v_24,12,20,0.857123,1.238019
+official/AWQ_v_64,8,21,0.818026,1.677565
+official/AWQ_o_24,12,21,0.859740,1.206076
+official/AWQ_o_64,9,22,0.819962,1.648344
+official/AWQ_gate_24,0,1,0.603100,5.080983
+official/AWQ_gate_64,1,5,0.675653,3.764270
+official/AWQ_up_24,0,0,0.530132,6.490952
+official/AWQ_up_64,2,6,0.638773,4.383242
+official/AWQ_down_24,11,17,0.840845,1.411937
+official/AWQ_down_64,8,18,0.801862,1.913040

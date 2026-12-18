@@ -1,0 +1,9 @@
+method,top1_count,top5_count,mean_cos,mean_KL
+official/AWQ_early_24,0,0,0.037564,9.456575
+official/AWQ_early_64,0,0,0.045956,8.914230
+official/AWQ_late_24,0,0,0.462776,7.654867
+official/AWQ_late_64,2,4,0.569772,5.377937
+official/AWQ_only22_24,0,0,0.465328,7.621275
+official/AWQ_only22_64,2,3,0.570955,5.369886
+official/AWQ_except22_24,0,0,0.036911,9.444397
+official/AWQ_except22_64,0,0,0.043170,8.918314

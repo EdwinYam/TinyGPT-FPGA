@@ -1,0 +1,48 @@
+--------------------------------------------------------------------------------
+ Version 20.1 720
+ Copyright (C) 2020 Intel Corporation. All rights reserved.
+ Your use of Intel Corporation's design tools, logic functions
+ and other software and tools, and its AMPP partner logic
+ functions, and any output files from any of the foregoing
+ (including device programming or simulation files), and any
+ associated documentation or information is expressly subject
+ to the terms and conditions of the Intel Program License
+ Subscription Agreement, the Intel Quartus Prime License Agreement,
+ the Intel MegaCore Function License Agreement, or other
+ applicable license agreement, including, without limitation,
+ that your use is for the sole purpose of programming logic
+ devices manufactured by Intel and sold by Intel or its
+ authorized distributors.  Please refer to the applicable
+ agreement for further details.
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+ Welcome to Intel's FPGA System Console
+
+ This Tcl console provides access to the hardware modules instantiated in your
+ FPGA. You can use System Console for all of the following purposes:
+
+    * To start, stop, or step a Nios II processor
+    * To read or write Avalon Memory-Mapped (Avalon-MM) slaves using special
+     masters
+    * To sample the SOPC system clock as well as system reset signal
+    * To run JTAG loopback tests to analyze board noise problems
+    * To shift arbitrary instruction register and data register values to
+     instantiated system level debug (SLD) nodes
+
+ In addition, the directory <QuartusII Dir>/sopc_builder/system_console/scripts
+ contains Tcl files that provide miscellaneous utilities and examples of how to
+ access the functionality provided. You can include those macros in your
+ scripts by issuing Tcl source commands.
+--------------------------------------------------------------------------------
+stats=0x00000003 0x0000a561 0x000092ea 0x00000000 0x00008000 0x00008000 0x000092ea
+PASS bytes=1048576 write=2.47674 read=2.78802 GB/s
+stats=0x00000003 0x00a586ad 0x0092b01f 0x00000000 0x00800000 0x00800000 0x0092b01f
+PASS bytes=268435456 write=2.47453 read=2.79232 GB/s
+stats=0x00000003 0x00a586ad 0x0092b03b 0x00000000 0x00800000 0x00800000 0x0092b03b
+PASS bytes=268435456 write=2.47453 read=2.79231 GB/s
+stats=0x00000003 0x00a586ad 0x0092b03d 0x00000000 0x00800000 0x00800000 0x0092b03d
+PASS bytes=268435456 write=2.47453 read=2.79231 GB/s
+stats=0x00000003 0x00a586ad 0x0092b01f 0x00000000 0x00800000 0x00800000 0x0092b01f
+PASS bytes=268435456 write=2.47453 read=2.79232 GB/s
+stats=0x00000003 0x00a586ad 0x0092b021 0x00000000 0x00800000 0x00800000 0x0092b021
+PASS bytes=268435456 write=2.47453 read=2.79232 GB/s
