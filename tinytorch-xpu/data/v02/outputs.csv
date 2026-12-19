@@ -1,0 +1,701 @@
+device,case,run,name,raw
+cpu,first,0,z,112 -32 48 160 192 64 -128 192
+cpu,first,0,y,112 0 48 160 192 64 0 192
+cpu,first,0,dz,-144 0 48 -96 -64 -192 0 64
+cpu,first,0,dw,-208 -256 -16 -256 -48 16
+cpu,first,0,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,first,0,weight,154 -32 66 160 -26 62
+cpu,first,0,loss,151
+cpu,first,0,pred,141 0 53 191 220 128 0 174
+cpu,reset,0,z,112 -32 48 160 192 64 -128 192
+cpu,reset,0,y,112 0 48 160 192 64 0 192
+cpu,reset,0,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,0,dw,-208 -256 -16 -256 -48 16
+cpu,reset,0,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,0,weight,154 -32 66 160 -26 62
+cpu,reset,0,loss,151
+cpu,reset,0,pred,141 0 53 191 220 128 0 174
+cpu,reset,1,z,112 -32 48 160 192 64 -128 192
+cpu,reset,1,y,112 0 48 160 192 64 0 192
+cpu,reset,1,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,1,dw,-208 -256 -16 -256 -48 16
+cpu,reset,1,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,1,weight,154 -32 66 160 -26 62
+cpu,reset,1,loss,151
+cpu,reset,1,pred,141 0 53 191 220 128 0 174
+cpu,reset,2,z,112 -32 48 160 192 64 -128 192
+cpu,reset,2,y,112 0 48 160 192 64 0 192
+cpu,reset,2,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,2,dw,-208 -256 -16 -256 -48 16
+cpu,reset,2,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,2,weight,154 -32 66 160 -26 62
+cpu,reset,2,loss,151
+cpu,reset,2,pred,141 0 53 191 220 128 0 174
+cpu,reset,3,z,112 -32 48 160 192 64 -128 192
+cpu,reset,3,y,112 0 48 160 192 64 0 192
+cpu,reset,3,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,3,dw,-208 -256 -16 -256 -48 16
+cpu,reset,3,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,3,weight,154 -32 66 160 -26 62
+cpu,reset,3,loss,151
+cpu,reset,3,pred,141 0 53 191 220 128 0 174
+cpu,reset,4,z,112 -32 48 160 192 64 -128 192
+cpu,reset,4,y,112 0 48 160 192 64 0 192
+cpu,reset,4,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,4,dw,-208 -256 -16 -256 -48 16
+cpu,reset,4,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,4,weight,154 -32 66 160 -26 62
+cpu,reset,4,loss,151
+cpu,reset,4,pred,141 0 53 191 220 128 0 174
+cpu,reset,5,z,112 -32 48 160 192 64 -128 192
+cpu,reset,5,y,112 0 48 160 192 64 0 192
+cpu,reset,5,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,5,dw,-208 -256 -16 -256 -48 16
+cpu,reset,5,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,5,weight,154 -32 66 160 -26 62
+cpu,reset,5,loss,151
+cpu,reset,5,pred,141 0 53 191 220 128 0 174
+cpu,reset,6,z,112 -32 48 160 192 64 -128 192
+cpu,reset,6,y,112 0 48 160 192 64 0 192
+cpu,reset,6,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,6,dw,-208 -256 -16 -256 -48 16
+cpu,reset,6,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,6,weight,154 -32 66 160 -26 62
+cpu,reset,6,loss,151
+cpu,reset,6,pred,141 0 53 191 220 128 0 174
+cpu,reset,7,z,112 -32 48 160 192 64 -128 192
+cpu,reset,7,y,112 0 48 160 192 64 0 192
+cpu,reset,7,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,7,dw,-208 -256 -16 -256 -48 16
+cpu,reset,7,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,7,weight,154 -32 66 160 -26 62
+cpu,reset,7,loss,151
+cpu,reset,7,pred,141 0 53 191 220 128 0 174
+cpu,reset,8,z,112 -32 48 160 192 64 -128 192
+cpu,reset,8,y,112 0 48 160 192 64 0 192
+cpu,reset,8,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,8,dw,-208 -256 -16 -256 -48 16
+cpu,reset,8,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,8,weight,154 -32 66 160 -26 62
+cpu,reset,8,loss,151
+cpu,reset,8,pred,141 0 53 191 220 128 0 174
+cpu,reset,9,z,112 -32 48 160 192 64 -128 192
+cpu,reset,9,y,112 0 48 160 192 64 0 192
+cpu,reset,9,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,9,dw,-208 -256 -16 -256 -48 16
+cpu,reset,9,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,9,weight,154 -32 66 160 -26 62
+cpu,reset,9,loss,151
+cpu,reset,9,pred,141 0 53 191 220 128 0 174
+cpu,reset,10,z,112 -32 48 160 192 64 -128 192
+cpu,reset,10,y,112 0 48 160 192 64 0 192
+cpu,reset,10,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,10,dw,-208 -256 -16 -256 -48 16
+cpu,reset,10,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,10,weight,154 -32 66 160 -26 62
+cpu,reset,10,loss,151
+cpu,reset,10,pred,141 0 53 191 220 128 0 174
+cpu,reset,11,z,112 -32 48 160 192 64 -128 192
+cpu,reset,11,y,112 0 48 160 192 64 0 192
+cpu,reset,11,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,11,dw,-208 -256 -16 -256 -48 16
+cpu,reset,11,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,11,weight,154 -32 66 160 -26 62
+cpu,reset,11,loss,151
+cpu,reset,11,pred,141 0 53 191 220 128 0 174
+cpu,reset,12,z,112 -32 48 160 192 64 -128 192
+cpu,reset,12,y,112 0 48 160 192 64 0 192
+cpu,reset,12,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,12,dw,-208 -256 -16 -256 -48 16
+cpu,reset,12,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,12,weight,154 -32 66 160 -26 62
+cpu,reset,12,loss,151
+cpu,reset,12,pred,141 0 53 191 220 128 0 174
+cpu,reset,13,z,112 -32 48 160 192 64 -128 192
+cpu,reset,13,y,112 0 48 160 192 64 0 192
+cpu,reset,13,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,13,dw,-208 -256 -16 -256 -48 16
+cpu,reset,13,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,13,weight,154 -32 66 160 -26 62
+cpu,reset,13,loss,151
+cpu,reset,13,pred,141 0 53 191 220 128 0 174
+cpu,reset,14,z,112 -32 48 160 192 64 -128 192
+cpu,reset,14,y,112 0 48 160 192 64 0 192
+cpu,reset,14,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,14,dw,-208 -256 -16 -256 -48 16
+cpu,reset,14,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,14,weight,154 -32 66 160 -26 62
+cpu,reset,14,loss,151
+cpu,reset,14,pred,141 0 53 191 220 128 0 174
+cpu,reset,15,z,112 -32 48 160 192 64 -128 192
+cpu,reset,15,y,112 0 48 160 192 64 0 192
+cpu,reset,15,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,15,dw,-208 -256 -16 -256 -48 16
+cpu,reset,15,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,15,weight,154 -32 66 160 -26 62
+cpu,reset,15,loss,151
+cpu,reset,15,pred,141 0 53 191 220 128 0 174
+cpu,reset,16,z,112 -32 48 160 192 64 -128 192
+cpu,reset,16,y,112 0 48 160 192 64 0 192
+cpu,reset,16,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,16,dw,-208 -256 -16 -256 -48 16
+cpu,reset,16,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,16,weight,154 -32 66 160 -26 62
+cpu,reset,16,loss,151
+cpu,reset,16,pred,141 0 53 191 220 128 0 174
+cpu,reset,17,z,112 -32 48 160 192 64 -128 192
+cpu,reset,17,y,112 0 48 160 192 64 0 192
+cpu,reset,17,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,17,dw,-208 -256 -16 -256 -48 16
+cpu,reset,17,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,17,weight,154 -32 66 160 -26 62
+cpu,reset,17,loss,151
+cpu,reset,17,pred,141 0 53 191 220 128 0 174
+cpu,reset,18,z,112 -32 48 160 192 64 -128 192
+cpu,reset,18,y,112 0 48 160 192 64 0 192
+cpu,reset,18,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,18,dw,-208 -256 -16 -256 -48 16
+cpu,reset,18,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,18,weight,154 -32 66 160 -26 62
+cpu,reset,18,loss,151
+cpu,reset,18,pred,141 0 53 191 220 128 0 174
+cpu,reset,19,z,112 -32 48 160 192 64 -128 192
+cpu,reset,19,y,112 0 48 160 192 64 0 192
+cpu,reset,19,dz,-144 0 48 -96 -64 -192 0 64
+cpu,reset,19,dw,-208 -256 -16 -256 -48 16
+cpu,reset,19,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+cpu,reset,19,weight,154 -32 66 160 -26 62
+cpu,reset,19,loss,151
+cpu,reset,19,pred,141 0 53 191 220 128 0 174
+cpu,resident,0,z,141 -1 53 191 220 128 -147 174
+cpu,resident,0,y,141 0 53 191 220 128 0 174
+cpu,resident,0,dz,-116 0 52 -66 -36 -128 0 46
+cpu,resident,0,dw,-152 -174 16 -171 -32 13
+cpu,resident,0,dx,-70 -30 11 39 -28 -22 -6 -90 -28 -6 28 11
+cpu,resident,0,weight,173 -10 64 182 -22 61
+cpu,resident,0,loss,77
+cpu,resident,0,pred,162 20 53 212 237 172 0 162
+cpu,resident,1,z,162 20 53 212 237 172 -163 162
+cpu,resident,1,y,162 20 53 212 237 172 0 162
+cpu,resident,1,dz,-94 20 52 -44 -20 -84 0 34
+cpu,resident,1,dw,-114 -98 32 -111 -21 22
+cpu,resident,1,dx,-65 -10 12 36 -19 -15 -11 -65 -19 -2 24 8
+cpu,resident,1,weight,188 3 60 196 -19 59
+cpu,resident,1,loss,42
+cpu,resident,1,pred,178 32 50 225 248 199 0 154
+cpu,resident,2,z,178 32 50 225 248 199 -177 154
+cpu,resident,2,y,178 32 50 225 248 199 0 154
+cpu,resident,2,dz,-78 32 50 -32 -8 -58 0 26
+cpu,resident,2,dw,-86 -52 42 -77 -14 26
+cpu,resident,2,dx,-57 6 13 36 -13 -12 -7 -47 -13 0 19 5
+cpu,resident,2,weight,199 10 55 206 -17 56
+cpu,resident,2,loss,26
+cpu,resident,2,pred,190 38 46 234 254 216 0 149
+cpu,resident,3,z,190 38 46 234 254 216 -189 149
+cpu,resident,3,y,190 38 46 234 254 216 0 149
+cpu,resident,3,dz,-66 38 46 -22 -2 -40 0 20
+cpu,resident,3,dw,-68 -22 44 -52 -10 28
+cpu,resident,3,dx,-50 16 12 34 -8 -8 -4 -33 -9 0 16 4
+cpu,resident,3,weight,208 13 50 213 -15 53
+cpu,resident,3,loss,19
+cpu,resident,3,pred,200 39 42 239 258 226 0 146
+cpu,resident,4,z,200 39 42 239 258 226 -198 146
+cpu,resident,4,y,200 39 42 239 258 226 0 146
+cpu,resident,4,dz,-56 38 42 -18 2 -30 0 18
+cpu,resident,4,dw,-54 -10 44 -39 -7 28
+cpu,resident,4,dx,-44 20 11 33 -7 -7 0 -25 -7 0 14 3
+cpu,resident,4,weight,215 15 45 218 -14 50
+cpu,resident,4,loss,14
+cpu,resident,4,pred,208 40 38 243 260 233 0 144
+cpu,resident,5,z,208 40 38 243 260 233 -207 144
+cpu,resident,5,y,208 40 38 243 260 233 0 144
+cpu,resident,5,dz,-48 40 38 -14 4 -24 0 16
+cpu,resident,5,dw,-44 0 42 -30 -5 29
+cpu,resident,5,dx,-38 25 10 31 -6 -5 1 -20 -5 0 13 3
+cpu,resident,5,weight,221 15 40 222 -13 47
+cpu,resident,5,loss,11
+cpu,resident,5,pred,214 38 33 245 261 237 0 143
+cpu,resident,6,z,214 38 33 245 261 237 -214 143
+cpu,resident,6,y,214 38 33 245 261 237 0 143
+cpu,resident,6,dz,-42 38 32 -12 4 -20 0 14
+cpu,resident,6,dw,-38 4 36 -25 -5 27
+cpu,resident,6,dx,-35 26 9 26 -6 -4 2 -17 -4 0 12 2
+cpu,resident,6,weight,226 15 36 226 -12 44
+cpu,resident,6,loss,8
+cpu,resident,6,pred,220 37 30 248 262 241 0 142
+cpu,resident,7,z,220 37 30 248 262 241 -220 142
+cpu,resident,7,y,220 37 30 248 262 241 0 142
+cpu,resident,7,dz,-36 36 30 -8 6 -16 0 14
+cpu,resident,7,dw,-30 6 36 -17 -3 28
+cpu,resident,7,dx,-30 26 7 26 -3 -3 4 -14 -4 0 12 2
+cpu,resident,7,weight,230 15 32 229 -11 41
+cpu,resident,7,loss,6
+cpu,resident,7,pred,224 35 26 249 262 244 0 140
+cpu,resident,8,z,224 35 26 249 262 244 -225 140
+cpu,resident,8,y,224 35 26 249 262 244 0 140
+cpu,resident,8,dz,-32 34 26 -8 6 -12 0 12
+cpu,resident,8,dw,-26 10 32 -14 -3 25
+cpu,resident,8,dx,-27 26 6 22 -4 -3 4 -10 -3 0 10 1
+cpu,resident,8,weight,234 14 28 231 -10 38
+cpu,resident,8,loss,5
+cpu,resident,8,pred,229 33 23 250 262 245 0 139
+cpu,resident,9,z,229 33 23 250 262 245 -230 139
+cpu,resident,9,y,229 33 23 250 262 245 0 139
+cpu,resident,9,dz,-28 32 22 -6 6 -12 0 10
+cpu,resident,9,dw,-22 10 28 -13 -3 23
+cpu,resident,9,dx,-24 25 5 19 -4 -2 4 -11 -3 0 9 1
+cpu,resident,9,weight,237 13 25 233 -9 36
+cpu,resident,9,loss,4
+cpu,resident,9,pred,232 31 20 251 262 246 0 139
+cpu,resident,10,z,232 31 20 251 262 246 -234 139
+cpu,resident,10,y,232 31 20 251 262 246 0 139
+cpu,resident,10,dz,-24 30 20 -6 6 -10 0 10
+cpu,resident,10,dw,-18 10 26 -11 -2 22
+cpu,resident,10,dx,-21 24 5 18 -4 -2 5 -9 -2 0 9 1
+cpu,resident,10,weight,240 12 22 235 -8 34
+cpu,resident,10,loss,3
+cpu,resident,10,pred,236 29 18 252 262 247 0 139
+cpu,resident,11,z,236 29 18 252 262 247 -237 139
+cpu,resident,11,y,236 29 18 252 262 247 0 139
+cpu,resident,11,dz,-20 28 18 -4 6 -10 0 10
+cpu,resident,11,dw,-14 8 24 -9 -1 22
+cpu,resident,11,dx,-18 23 4 16 -3 -2 5 -9 -2 0 9 1
+cpu,resident,11,weight,242 11 19 237 -7 32
+cpu,resident,11,loss,2
+cpu,resident,11,pred,238 27 15 253 261 248 0 139
+cpu,resident,12,z,238 27 15 253 261 248 -240 139
+cpu,resident,12,y,238 27 15 253 261 248 0 139
+cpu,resident,12,dz,-18 26 14 -4 4 -8 0 10
+cpu,resident,12,dw,-14 8 18 -7 -2 21
+cpu,resident,12,dx,-16 22 3 13 -3 -1 3 -8 -2 0 9 1
+cpu,resident,12,weight,244 10 17 238 -6 30
+cpu,resident,12,loss,1
+cpu,resident,12,pred,241 25 14 253 261 248 0 139
+cpu,resident,13,z,241 25 14 253 261 248 -242 139
+cpu,resident,13,y,241 25 14 253 261 248 0 139
+cpu,resident,13,dz,-16 24 14 -4 4 -8 0 10
+cpu,resident,13,dw,-12 6 18 -7 -1 20
+cpu,resident,13,dx,-15 21 3 13 -3 -1 3 -8 -2 0 9 1
+cpu,resident,13,weight,246 10 15 239 -5 28
+cpu,resident,13,loss,1
+cpu,resident,13,pred,243 24 12 253 261 249 0 137
+cpu,resident,14,z,243 24 12 253 261 249 -244 137
+cpu,resident,14,y,243 24 12 253 261 249 0 137
+cpu,resident,14,dz,-14 24 12 -4 4 -8 0 8
+cpu,resident,14,dw,-10 8 16 -8 -1 18
+cpu,resident,14,dx,-13 21 2 11 -4 -1 3 -8 -1 0 7 0
+cpu,resident,14,weight,248 9 13 240 -4 26
+cpu,resident,14,loss,1
+cpu,resident,14,pred,246 22 11 253 261 249 0 137
+cpu,resident,15,z,246 22 11 253 261 249 -246 137
+cpu,resident,15,y,246 22 11 253 261 249 0 137
+cpu,resident,15,dz,-10 22 10 -4 4 -8 0 8
+cpu,resident,15,dw,-6 6 14 -8 0 17
+cpu,resident,15,dx,-9 20 2 9 -4 -1 3 -8 -1 0 7 0
+cpu,resident,15,weight,249 9 12 241 -4 24
+cpu,resident,15,loss,0
+cpu,resident,15,pred,247 21 10 253 261 250 0 135
+cpu,resident,16,z,247 21 10 253 261 250 -247 135
+cpu,resident,16,y,247 21 10 253 261 250 0 135
+cpu,resident,16,dz,-10 20 10 -4 4 -6 0 6
+cpu,resident,16,dw,-6 8 14 -7 0 14
+cpu,resident,16,dx,-10 18 2 9 -4 -1 3 -6 -1 0 5 0
+cpu,resident,16,weight,250 8 11 242 -4 23
+cpu,resident,16,loss,0
+cpu,resident,16,pred,248 19 9 253 261 250 0 136
+cpu,resident,17,z,248 19 9 253 261 250 -249 136
+cpu,resident,17,y,248 19 9 253 261 250 0 136
+cpu,resident,17,dz,-8 18 8 -4 4 -6 0 8
+cpu,resident,17,dw,-4 4 12 -6 0 15
+cpu,resident,17,dx,-8 16 1 7 -4 -1 3 -6 -1 0 7 0
+cpu,resident,17,weight,251 8 10 243 -4 22
+cpu,resident,17,loss,0
+cpu,resident,17,pred,249 19 8 254 261 251 0 135
+cpu,resident,18,z,249 19 8 254 261 251 -250 135
+cpu,resident,18,y,249 19 8 254 261 251 0 135
+cpu,resident,18,dz,-8 18 8 -2 4 -6 0 6
+cpu,resident,18,dw,-4 6 12 -5 0 14
+cpu,resident,18,dx,-8 16 1 7 -2 -1 3 -6 -1 0 5 0
+cpu,resident,18,weight,252 8 9 244 -4 21
+cpu,resident,18,loss,0
+cpu,resident,18,pred,250 18 7 254 261 252 0 135
+cpu,resident,19,z,250 18 7 254 261 252 -252 135
+cpu,resident,19,y,250 18 7 254 261 252 0 135
+cpu,resident,19,dz,-6 18 6 -2 4 -4 0 6
+cpu,resident,19,dw,-2 8 10 -3 0 14
+cpu,resident,19,dx,-6 16 1 5 -2 -1 3 -4 -1 0 5 0
+cpu,resident,19,weight,253 7 8 245 -4 20
+cpu,resident,19,loss,0
+cpu,resident,19,pred,251 17 6 255 261 252 0 135
+cpu,switch,0,pred,251 17 6 255 261 252 0 135
+cpu,inference,0,pred,251 17 6 255 261 252 0 135
+cpu,inference,1,pred,251 17 6 255 261 252 0 135
+cpu,inference,2,pred,251 17 6 255 261 252 0 135
+cpu,inference,3,pred,251 17 6 255 261 252 0 135
+cpu,inference,4,pred,251 17 6 255 261 252 0 135
+cpu,inference,5,pred,251 17 6 255 261 252 0 135
+cpu,inference,6,pred,251 17 6 255 261 252 0 135
+cpu,inference,7,pred,251 17 6 255 261 252 0 135
+cpu,inference,8,pred,251 17 6 255 261 252 0 135
+cpu,inference,9,pred,251 17 6 255 261 252 0 135
+cpu,inference,10,pred,251 17 6 255 261 252 0 135
+cpu,inference,11,pred,251 17 6 255 261 252 0 135
+cpu,inference,12,pred,251 17 6 255 261 252 0 135
+cpu,inference,13,pred,251 17 6 255 261 252 0 135
+cpu,inference,14,pred,251 17 6 255 261 252 0 135
+cpu,inference,15,pred,251 17 6 255 261 252 0 135
+cpu,inference,16,pred,251 17 6 255 261 252 0 135
+cpu,inference,17,pred,251 17 6 255 261 252 0 135
+cpu,inference,18,pred,251 17 6 255 261 252 0 135
+cpu,inference,19,pred,251 17 6 255 261 252 0 135
+cpu,queued,0,pred,253 14 3 256 260 254 0 134
+xpu,first,0,z,112 -32 48 160 192 64 -128 192
+xpu,first,0,y,112 0 48 160 192 64 0 192
+xpu,first,0,dz,-144 0 48 -96 -64 -192 0 64
+xpu,first,0,dw,-208 -256 -16 -256 -48 16
+xpu,first,0,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,first,0,weight,154 -32 66 160 -26 62
+xpu,first,0,loss,151
+xpu,first,0,pred,141 0 53 191 220 128 0 174
+xpu,reset,0,z,112 -32 48 160 192 64 -128 192
+xpu,reset,0,y,112 0 48 160 192 64 0 192
+xpu,reset,0,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,0,dw,-208 -256 -16 -256 -48 16
+xpu,reset,0,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,0,weight,154 -32 66 160 -26 62
+xpu,reset,0,loss,151
+xpu,reset,0,pred,141 0 53 191 220 128 0 174
+xpu,reset,1,z,112 -32 48 160 192 64 -128 192
+xpu,reset,1,y,112 0 48 160 192 64 0 192
+xpu,reset,1,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,1,dw,-208 -256 -16 -256 -48 16
+xpu,reset,1,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,1,weight,154 -32 66 160 -26 62
+xpu,reset,1,loss,151
+xpu,reset,1,pred,141 0 53 191 220 128 0 174
+xpu,reset,2,z,112 -32 48 160 192 64 -128 192
+xpu,reset,2,y,112 0 48 160 192 64 0 192
+xpu,reset,2,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,2,dw,-208 -256 -16 -256 -48 16
+xpu,reset,2,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,2,weight,154 -32 66 160 -26 62
+xpu,reset,2,loss,151
+xpu,reset,2,pred,141 0 53 191 220 128 0 174
+xpu,reset,3,z,112 -32 48 160 192 64 -128 192
+xpu,reset,3,y,112 0 48 160 192 64 0 192
+xpu,reset,3,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,3,dw,-208 -256 -16 -256 -48 16
+xpu,reset,3,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,3,weight,154 -32 66 160 -26 62
+xpu,reset,3,loss,151
+xpu,reset,3,pred,141 0 53 191 220 128 0 174
+xpu,reset,4,z,112 -32 48 160 192 64 -128 192
+xpu,reset,4,y,112 0 48 160 192 64 0 192
+xpu,reset,4,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,4,dw,-208 -256 -16 -256 -48 16
+xpu,reset,4,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,4,weight,154 -32 66 160 -26 62
+xpu,reset,4,loss,151
+xpu,reset,4,pred,141 0 53 191 220 128 0 174
+xpu,reset,5,z,112 -32 48 160 192 64 -128 192
+xpu,reset,5,y,112 0 48 160 192 64 0 192
+xpu,reset,5,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,5,dw,-208 -256 -16 -256 -48 16
+xpu,reset,5,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,5,weight,154 -32 66 160 -26 62
+xpu,reset,5,loss,151
+xpu,reset,5,pred,141 0 53 191 220 128 0 174
+xpu,reset,6,z,112 -32 48 160 192 64 -128 192
+xpu,reset,6,y,112 0 48 160 192 64 0 192
+xpu,reset,6,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,6,dw,-208 -256 -16 -256 -48 16
+xpu,reset,6,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,6,weight,154 -32 66 160 -26 62
+xpu,reset,6,loss,151
+xpu,reset,6,pred,141 0 53 191 220 128 0 174
+xpu,reset,7,z,112 -32 48 160 192 64 -128 192
+xpu,reset,7,y,112 0 48 160 192 64 0 192
+xpu,reset,7,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,7,dw,-208 -256 -16 -256 -48 16
+xpu,reset,7,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,7,weight,154 -32 66 160 -26 62
+xpu,reset,7,loss,151
+xpu,reset,7,pred,141 0 53 191 220 128 0 174
+xpu,reset,8,z,112 -32 48 160 192 64 -128 192
+xpu,reset,8,y,112 0 48 160 192 64 0 192
+xpu,reset,8,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,8,dw,-208 -256 -16 -256 -48 16
+xpu,reset,8,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,8,weight,154 -32 66 160 -26 62
+xpu,reset,8,loss,151
+xpu,reset,8,pred,141 0 53 191 220 128 0 174
+xpu,reset,9,z,112 -32 48 160 192 64 -128 192
+xpu,reset,9,y,112 0 48 160 192 64 0 192
+xpu,reset,9,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,9,dw,-208 -256 -16 -256 -48 16
+xpu,reset,9,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,9,weight,154 -32 66 160 -26 62
+xpu,reset,9,loss,151
+xpu,reset,9,pred,141 0 53 191 220 128 0 174
+xpu,reset,10,z,112 -32 48 160 192 64 -128 192
+xpu,reset,10,y,112 0 48 160 192 64 0 192
+xpu,reset,10,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,10,dw,-208 -256 -16 -256 -48 16
+xpu,reset,10,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,10,weight,154 -32 66 160 -26 62
+xpu,reset,10,loss,151
+xpu,reset,10,pred,141 0 53 191 220 128 0 174
+xpu,reset,11,z,112 -32 48 160 192 64 -128 192
+xpu,reset,11,y,112 0 48 160 192 64 0 192
+xpu,reset,11,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,11,dw,-208 -256 -16 -256 -48 16
+xpu,reset,11,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,11,weight,154 -32 66 160 -26 62
+xpu,reset,11,loss,151
+xpu,reset,11,pred,141 0 53 191 220 128 0 174
+xpu,reset,12,z,112 -32 48 160 192 64 -128 192
+xpu,reset,12,y,112 0 48 160 192 64 0 192
+xpu,reset,12,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,12,dw,-208 -256 -16 -256 -48 16
+xpu,reset,12,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,12,weight,154 -32 66 160 -26 62
+xpu,reset,12,loss,151
+xpu,reset,12,pred,141 0 53 191 220 128 0 174
+xpu,reset,13,z,112 -32 48 160 192 64 -128 192
+xpu,reset,13,y,112 0 48 160 192 64 0 192
+xpu,reset,13,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,13,dw,-208 -256 -16 -256 -48 16
+xpu,reset,13,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,13,weight,154 -32 66 160 -26 62
+xpu,reset,13,loss,151
+xpu,reset,13,pred,141 0 53 191 220 128 0 174
+xpu,reset,14,z,112 -32 48 160 192 64 -128 192
+xpu,reset,14,y,112 0 48 160 192 64 0 192
+xpu,reset,14,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,14,dw,-208 -256 -16 -256 -48 16
+xpu,reset,14,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,14,weight,154 -32 66 160 -26 62
+xpu,reset,14,loss,151
+xpu,reset,14,pred,141 0 53 191 220 128 0 174
+xpu,reset,15,z,112 -32 48 160 192 64 -128 192
+xpu,reset,15,y,112 0 48 160 192 64 0 192
+xpu,reset,15,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,15,dw,-208 -256 -16 -256 -48 16
+xpu,reset,15,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,15,weight,154 -32 66 160 -26 62
+xpu,reset,15,loss,151
+xpu,reset,15,pred,141 0 53 191 220 128 0 174
+xpu,reset,16,z,112 -32 48 160 192 64 -128 192
+xpu,reset,16,y,112 0 48 160 192 64 0 192
+xpu,reset,16,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,16,dw,-208 -256 -16 -256 -48 16
+xpu,reset,16,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,16,weight,154 -32 66 160 -26 62
+xpu,reset,16,loss,151
+xpu,reset,16,pred,141 0 53 191 220 128 0 174
+xpu,reset,17,z,112 -32 48 160 192 64 -128 192
+xpu,reset,17,y,112 0 48 160 192 64 0 192
+xpu,reset,17,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,17,dw,-208 -256 -16 -256 -48 16
+xpu,reset,17,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,17,weight,154 -32 66 160 -26 62
+xpu,reset,17,loss,151
+xpu,reset,17,pred,141 0 53 191 220 128 0 174
+xpu,reset,18,z,112 -32 48 160 192 64 -128 192
+xpu,reset,18,y,112 0 48 160 192 64 0 192
+xpu,reset,18,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,18,dw,-208 -256 -16 -256 -48 16
+xpu,reset,18,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,18,weight,154 -32 66 160 -26 62
+xpu,reset,18,loss,151
+xpu,reset,18,pred,141 0 53 191 220 128 0 174
+xpu,reset,19,z,112 -32 48 160 192 64 -128 192
+xpu,reset,19,y,112 0 48 160 192 64 0 192
+xpu,reset,19,dz,-144 0 48 -96 -64 -192 0 64
+xpu,reset,19,dw,-208 -256 -16 -256 -48 16
+xpu,reset,19,dx,-72 -36 18 48 -36 -30 16 -112 -40 -16 32 16
+xpu,reset,19,weight,154 -32 66 160 -26 62
+xpu,reset,19,loss,151
+xpu,reset,19,pred,141 0 53 191 220 128 0 174
+xpu,resident,0,z,141 -1 53 191 220 128 -147 174
+xpu,resident,0,y,141 0 53 191 220 128 0 174
+xpu,resident,0,dz,-116 0 52 -66 -36 -128 0 46
+xpu,resident,0,dw,-152 -174 16 -171 -32 13
+xpu,resident,0,dx,-70 -30 11 39 -28 -22 -6 -90 -28 -6 28 11
+xpu,resident,0,weight,173 -10 64 182 -22 61
+xpu,resident,0,loss,77
+xpu,resident,0,pred,162 20 53 212 237 172 0 162
+xpu,resident,1,z,162 20 53 212 237 172 -163 162
+xpu,resident,1,y,162 20 53 212 237 172 0 162
+xpu,resident,1,dz,-94 20 52 -44 -20 -84 0 34
+xpu,resident,1,dw,-114 -98 32 -111 -21 22
+xpu,resident,1,dx,-65 -10 12 36 -19 -15 -11 -65 -19 -2 24 8
+xpu,resident,1,weight,188 3 60 196 -19 59
+xpu,resident,1,loss,42
+xpu,resident,1,pred,178 32 50 225 248 199 0 154
+xpu,resident,2,z,178 32 50 225 248 199 -177 154
+xpu,resident,2,y,178 32 50 225 248 199 0 154
+xpu,resident,2,dz,-78 32 50 -32 -8 -58 0 26
+xpu,resident,2,dw,-86 -52 42 -77 -14 26
+xpu,resident,2,dx,-57 6 13 36 -13 -12 -7 -47 -13 0 19 5
+xpu,resident,2,weight,199 10 55 206 -17 56
+xpu,resident,2,loss,26
+xpu,resident,2,pred,190 38 46 234 254 216 0 149
+xpu,resident,3,z,190 38 46 234 254 216 -189 149
+xpu,resident,3,y,190 38 46 234 254 216 0 149
+xpu,resident,3,dz,-66 38 46 -22 -2 -40 0 20
+xpu,resident,3,dw,-68 -22 44 -52 -10 28
+xpu,resident,3,dx,-50 16 12 34 -8 -8 -4 -33 -9 0 16 4
+xpu,resident,3,weight,208 13 50 213 -15 53
+xpu,resident,3,loss,19
+xpu,resident,3,pred,200 39 42 239 258 226 0 146
+xpu,resident,4,z,200 39 42 239 258 226 -198 146
+xpu,resident,4,y,200 39 42 239 258 226 0 146
+xpu,resident,4,dz,-56 38 42 -18 2 -30 0 18
+xpu,resident,4,dw,-54 -10 44 -39 -7 28
+xpu,resident,4,dx,-44 20 11 33 -7 -7 0 -25 -7 0 14 3
+xpu,resident,4,weight,215 15 45 218 -14 50
+xpu,resident,4,loss,14
+xpu,resident,4,pred,208 40 38 243 260 233 0 144
+xpu,resident,5,z,208 40 38 243 260 233 -207 144
+xpu,resident,5,y,208 40 38 243 260 233 0 144
+xpu,resident,5,dz,-48 40 38 -14 4 -24 0 16
+xpu,resident,5,dw,-44 0 42 -30 -5 29
+xpu,resident,5,dx,-38 25 10 31 -6 -5 1 -20 -5 0 13 3
+xpu,resident,5,weight,221 15 40 222 -13 47
+xpu,resident,5,loss,11
+xpu,resident,5,pred,214 38 33 245 261 237 0 143
+xpu,resident,6,z,214 38 33 245 261 237 -214 143
+xpu,resident,6,y,214 38 33 245 261 237 0 143
+xpu,resident,6,dz,-42 38 32 -12 4 -20 0 14
+xpu,resident,6,dw,-38 4 36 -25 -5 27
+xpu,resident,6,dx,-35 26 9 26 -6 -4 2 -17 -4 0 12 2
+xpu,resident,6,weight,226 15 36 226 -12 44
+xpu,resident,6,loss,8
+xpu,resident,6,pred,220 37 30 248 262 241 0 142
+xpu,resident,7,z,220 37 30 248 262 241 -220 142
+xpu,resident,7,y,220 37 30 248 262 241 0 142
+xpu,resident,7,dz,-36 36 30 -8 6 -16 0 14
+xpu,resident,7,dw,-30 6 36 -17 -3 28
+xpu,resident,7,dx,-30 26 7 26 -3 -3 4 -14 -4 0 12 2
+xpu,resident,7,weight,230 15 32 229 -11 41
+xpu,resident,7,loss,6
+xpu,resident,7,pred,224 35 26 249 262 244 0 140
+xpu,resident,8,z,224 35 26 249 262 244 -225 140
+xpu,resident,8,y,224 35 26 249 262 244 0 140
+xpu,resident,8,dz,-32 34 26 -8 6 -12 0 12
+xpu,resident,8,dw,-26 10 32 -14 -3 25
+xpu,resident,8,dx,-27 26 6 22 -4 -3 4 -10 -3 0 10 1
+xpu,resident,8,weight,234 14 28 231 -10 38
+xpu,resident,8,loss,5
+xpu,resident,8,pred,229 33 23 250 262 245 0 139
+xpu,resident,9,z,229 33 23 250 262 245 -230 139
+xpu,resident,9,y,229 33 23 250 262 245 0 139
+xpu,resident,9,dz,-28 32 22 -6 6 -12 0 10
+xpu,resident,9,dw,-22 10 28 -13 -3 23
+xpu,resident,9,dx,-24 25 5 19 -4 -2 4 -11 -3 0 9 1
+xpu,resident,9,weight,237 13 25 233 -9 36
+xpu,resident,9,loss,4
+xpu,resident,9,pred,232 31 20 251 262 246 0 139
+xpu,resident,10,z,232 31 20 251 262 246 -234 139
+xpu,resident,10,y,232 31 20 251 262 246 0 139
+xpu,resident,10,dz,-24 30 20 -6 6 -10 0 10
+xpu,resident,10,dw,-18 10 26 -11 -2 22
+xpu,resident,10,dx,-21 24 5 18 -4 -2 5 -9 -2 0 9 1
+xpu,resident,10,weight,240 12 22 235 -8 34
+xpu,resident,10,loss,3
+xpu,resident,10,pred,236 29 18 252 262 247 0 139
+xpu,resident,11,z,236 29 18 252 262 247 -237 139
+xpu,resident,11,y,236 29 18 252 262 247 0 139
+xpu,resident,11,dz,-20 28 18 -4 6 -10 0 10
+xpu,resident,11,dw,-14 8 24 -9 -1 22
+xpu,resident,11,dx,-18 23 4 16 -3 -2 5 -9 -2 0 9 1
+xpu,resident,11,weight,242 11 19 237 -7 32
+xpu,resident,11,loss,2
+xpu,resident,11,pred,238 27 15 253 261 248 0 139
+xpu,resident,12,z,238 27 15 253 261 248 -240 139
+xpu,resident,12,y,238 27 15 253 261 248 0 139
+xpu,resident,12,dz,-18 26 14 -4 4 -8 0 10
+xpu,resident,12,dw,-14 8 18 -7 -2 21
+xpu,resident,12,dx,-16 22 3 13 -3 -1 3 -8 -2 0 9 1
+xpu,resident,12,weight,244 10 17 238 -6 30
+xpu,resident,12,loss,1
+xpu,resident,12,pred,241 25 14 253 261 248 0 139
+xpu,resident,13,z,241 25 14 253 261 248 -242 139
+xpu,resident,13,y,241 25 14 253 261 248 0 139
+xpu,resident,13,dz,-16 24 14 -4 4 -8 0 10
+xpu,resident,13,dw,-12 6 18 -7 -1 20
+xpu,resident,13,dx,-15 21 3 13 -3 -1 3 -8 -2 0 9 1
+xpu,resident,13,weight,246 10 15 239 -5 28
+xpu,resident,13,loss,1
+xpu,resident,13,pred,243 24 12 253 261 249 0 137
+xpu,resident,14,z,243 24 12 253 261 249 -244 137
+xpu,resident,14,y,243 24 12 253 261 249 0 137
+xpu,resident,14,dz,-14 24 12 -4 4 -8 0 8
+xpu,resident,14,dw,-10 8 16 -8 -1 18
+xpu,resident,14,dx,-13 21 2 11 -4 -1 3 -8 -1 0 7 0
+xpu,resident,14,weight,248 9 13 240 -4 26
+xpu,resident,14,loss,1
+xpu,resident,14,pred,246 22 11 253 261 249 0 137
+xpu,resident,15,z,246 22 11 253 261 249 -246 137
+xpu,resident,15,y,246 22 11 253 261 249 0 137
+xpu,resident,15,dz,-10 22 10 -4 4 -8 0 8
+xpu,resident,15,dw,-6 6 14 -8 0 17
+xpu,resident,15,dx,-9 20 2 9 -4 -1 3 -8 -1 0 7 0
+xpu,resident,15,weight,249 9 12 241 -4 24
+xpu,resident,15,loss,0
+xpu,resident,15,pred,247 21 10 253 261 250 0 135
+xpu,resident,16,z,247 21 10 253 261 250 -247 135
+xpu,resident,16,y,247 21 10 253 261 250 0 135
+xpu,resident,16,dz,-10 20 10 -4 4 -6 0 6
+xpu,resident,16,dw,-6 8 14 -7 0 14
+xpu,resident,16,dx,-10 18 2 9 -4 -1 3 -6 -1 0 5 0
+xpu,resident,16,weight,250 8 11 242 -4 23
+xpu,resident,16,loss,0
+xpu,resident,16,pred,248 19 9 253 261 250 0 136
+xpu,resident,17,z,248 19 9 253 261 250 -249 136
+xpu,resident,17,y,248 19 9 253 261 250 0 136
+xpu,resident,17,dz,-8 18 8 -4 4 -6 0 8
+xpu,resident,17,dw,-4 4 12 -6 0 15
+xpu,resident,17,dx,-8 16 1 7 -4 -1 3 -6 -1 0 7 0
+xpu,resident,17,weight,251 8 10 243 -4 22
+xpu,resident,17,loss,0
+xpu,resident,17,pred,249 19 8 254 261 251 0 135
+xpu,resident,18,z,249 19 8 254 261 251 -250 135
+xpu,resident,18,y,249 19 8 254 261 251 0 135
+xpu,resident,18,dz,-8 18 8 -2 4 -6 0 6
+xpu,resident,18,dw,-4 6 12 -5 0 14
+xpu,resident,18,dx,-8 16 1 7 -2 -1 3 -6 -1 0 5 0
+xpu,resident,18,weight,252 8 9 244 -4 21
+xpu,resident,18,loss,0
+xpu,resident,18,pred,250 18 7 254 261 252 0 135
+xpu,resident,19,z,250 18 7 254 261 252 -252 135
+xpu,resident,19,y,250 18 7 254 261 252 0 135
+xpu,resident,19,dz,-6 18 6 -2 4 -4 0 6
+xpu,resident,19,dw,-2 8 10 -3 0 14
+xpu,resident,19,dx,-6 16 1 5 -2 -1 3 -4 -1 0 5 0
+xpu,resident,19,weight,253 7 8 245 -4 20
+xpu,resident,19,loss,0
+xpu,resident,19,pred,251 17 6 255 261 252 0 135
+xpu,switch,0,pred,251 17 6 255 261 252 0 135
+xpu,inference,0,pred,251 17 6 255 261 252 0 135
+xpu,inference,1,pred,251 17 6 255 261 252 0 135
+xpu,inference,2,pred,251 17 6 255 261 252 0 135
+xpu,inference,3,pred,251 17 6 255 261 252 0 135
+xpu,inference,4,pred,251 17 6 255 261 252 0 135
+xpu,inference,5,pred,251 17 6 255 261 252 0 135
+xpu,inference,6,pred,251 17 6 255 261 252 0 135
+xpu,inference,7,pred,251 17 6 255 261 252 0 135
+xpu,inference,8,pred,251 17 6 255 261 252 0 135
+xpu,inference,9,pred,251 17 6 255 261 252 0 135
+xpu,inference,10,pred,251 17 6 255 261 252 0 135
+xpu,inference,11,pred,251 17 6 255 261 252 0 135
+xpu,inference,12,pred,251 17 6 255 261 252 0 135
+xpu,inference,13,pred,251 17 6 255 261 252 0 135
+xpu,inference,14,pred,251 17 6 255 261 252 0 135
+xpu,inference,15,pred,251 17 6 255 261 252 0 135
+xpu,inference,16,pred,251 17 6 255 261 252 0 135
+xpu,inference,17,pred,251 17 6 255 261 252 0 135
+xpu,inference,18,pred,251 17 6 255 261 252 0 135
+xpu,inference,19,pred,251 17 6 255 261 252 0 135
+xpu,queued,0,pred,253 14 3 256 260 254 0 134

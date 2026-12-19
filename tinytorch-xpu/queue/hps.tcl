@@ -1,0 +1,21 @@
+package require -exact qsys 20.1
+load_system memsys.qsys
+set_instance_parameter_value ARM_A9_HPS quartus_ini_hps_ip_suppress_sdram_synth true
+set_instance_parameter_value ARM_A9_HPS LWH2F_Enable true
+add_instance sysclk clock_source
+set_instance_parameter_value sysclk clockFrequency 50000000
+add_interface clk clock end
+set_interface_property clk EXPORT_OF sysclk.clk_in
+add_interface reset reset end
+set_interface_property reset EXPORT_OF sysclk.clk_in_reset
+add_instance xpu_queue altera_avalon_mm_bridge
+set_instance_parameter_value xpu_queue DATA_WIDTH 32
+set_instance_parameter_value xpu_queue ADDRESS_WIDTH 19
+add_interface mm avalon start
+set_interface_property mm EXPORT_OF xpu_queue.m0
+add_connection sysclk.clk ARM_A9_HPS.h2f_lw_axi_clock
+add_connection sysclk.clk xpu_queue.clk
+add_connection sysclk.clk_reset xpu_queue.reset
+add_connection ARM_A9_HPS.h2f_lw_axi_master xpu_queue.s0
+set_connection_parameter_value ARM_A9_HPS.h2f_lw_axi_master/xpu_queue.s0 baseAddress 0x0
+save_system hps_queue.qsys

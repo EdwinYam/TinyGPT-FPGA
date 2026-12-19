@@ -1,4 +1,49 @@
-# TinyGPT and Qwen on DE1-SoC
+# TinyTorch-XPU on DE1-SoC
+
+A programmable Q8.8 tensor processor with a C++ functional simulator, Python autograd and an FPGA command queue. This branch includes the earlier TinyGPT and Qwen designs for comparison. **The v0.3 measurements use a 4×3 input and a 3×2 linear layer with ReLU.** Qwen runs on the separate D3–D6 decoder.
+
+[Hardware and ISA](xpu0/ISA.md) · [C++ runtime](xpu0/runtime/README.md) · [Queue API](tinytorch-xpu/QUEUE.md) · [Board results](tinytorch-xpu/RESULTS-v03.md) · [Raw measurements](tinytorch-xpu/data/v03/)
+
+## Start here
+
+| Area | Entry point |
+|---|---|
+| Qwen decoder experiments | [D4 profiler](d4/RESULTS.md), [D5 weight reuse](d5/RESULTS.md), [D6 scheduling](d6/RESULTS.md) |
+| Programmable hardware | [XPU-0](xpu0/README.md), [example programs](xpu0/examples.cpp), [validation](xpu0/RESULTS.md) |
+| Framework and training | [v0.1 autograd](tinytorch-xpu/README.md), [v0.2 persistent execution](tinytorch-xpu/PERSISTENT.md) |
+| Asynchronous execution | [v0.3 RTL](tinytorch-xpu/queue/queue.sv), [Python queue](tinytorch-xpu/tinytorch/graph_queue.py), [benchmark](tinytorch-xpu/queue_bench.py) |
+
+## Recheck XPU measurements offline
+
+Run from the repository root with Python 3.10 or newer. No board, compiler, model download or third-party package is needed for these archive checks.
+
+~~~sh
+python xpu0/verify.py
+python tinytorch-xpu/verify.py
+python tinytorch-xpu/resident_verify.py
+python tinytorch-xpu/queue_verify.py
+~~~
+
+## What the board measurements show
+
+Median microseconds per graph with matched readback policies. Single calls fetch every result. Each 1,000-step replay fetches the final snapshot once.
+
+| Workload | v0.2 JTAG | v0.3 JTAG | v0.2 / v0.3 |
+|---|---:|---:|---:|
+| Train, update and predict once | 9,341.40 | 11,512.20 | 0.81× |
+| Inference once | 1,908.25 | 4,054.30 | 0.47× |
+| Training replay ×1,000 | 1,424.94 | 15.05 | 94.69× |
+| Inference replay ×1,000 | 1,380.54 | 4.31 | 320.30× |
+
+Single calls regressed. Hardware loops avoid host intervention between iterations. The 2,137 captured values match across the simulator and both FPGA versions. CPU timing includes Python submissions and IPC to the C++ simulator. Native CPU performance remains unmeasured.
+
+The 50 MHz image uses 3,448 ALMs, 141 RAM blocks and 5 DSPs. [Timing](tinytorch-xpu/data/v03/v03.sta.summary) and [resource summaries](tinytorch-xpu/data/v03/v03.fit.summary) are included. Local DMA connects two on-chip memories. The AXI slave has simulation coverage only. ARM Linux and external DDR DMA remain unverified.
+
+For hardware builds read [XPU-0 prerequisites](xpu0/README.md) and [the v0.3 procedure](tinytorch-xpu/QUEUE.md). Programming scripts assume a dedicated board with the HPS halted. Do not use them against a running OS. Raw Quartus build trees, programming images and machine-specific logs are kept outside version control.
+
+---
+
+## Earlier TinyGPT and Qwen designs
 
 Two SystemVerilog language-model implementations for the Cyclone V 5CSEMA5F31C6. Start with [TinyGPT](tinygpt/README.md) for the character model or [DDR128](d3/DDR128.md) for the Qwen2.5-0.5B-Instruct decoder.
 

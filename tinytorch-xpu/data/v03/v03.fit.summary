@@ -1,0 +1,20 @@
+Fitter Status : Successful - Sat Dec 19 00:38:58 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : v03
+Top-level Entity Name : board
+Family : Cyclone V
+Device : 5CSEMA5F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 3,448 / 32,070 ( 11 % )
+Total registers : 5419
+Total pins : 1 / 457 ( < 1 % )
+Total virtual pins : 0
+Total block memory bits : 1,147,392 / 4,065,280 ( 28 % )
+Total RAM Blocks : 141 / 397 ( 36 % )
+Total DSP Blocks : 5 / 87 ( 6 % )
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0 / 6 ( 0 % )
+Total DLLs : 0 / 4 ( 0 % )
