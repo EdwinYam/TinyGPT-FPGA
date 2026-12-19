@@ -1,0 +1,7 @@
+build/
+tmp/
+work/
+transcript
+*.log
+*.wlf
+__pycache__/
