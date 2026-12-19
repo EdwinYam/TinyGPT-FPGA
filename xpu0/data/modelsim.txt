@@ -1,0 +1,12 @@
+# PASS serial outputs=1536 cycles=9486 simultaneous=0
+# PASS overlap outputs=1536 cycles=8458 simultaneous=1024
+# PASS train outputs=56 cycles=172 simultaneous=6
+# PASS edge outputs=30 cycles=59 simultaneous=5
+# PASS transpose outputs=38 cycles=146 simultaneous=0
+# PASS fault1 outputs=0 cycles=3 simultaneous=0
+# PASS fault2 outputs=0 cycles=3 simultaneous=0
+# PASS fault3 outputs=0 cycles=3 simultaneous=0
+# PASS fault4 outputs=0 cycles=3 simultaneous=0
+# PASS fault5 outputs=0 cycles=3 simultaneous=0
+# PASS fault6 outputs=1 cycles=1282 simultaneous=0
+# PASS ALL 3197

@@ -1,0 +1,10 @@
+PASS 16 host rejections, allocator reuse, cancel and queue boundary
+CPU train cycles=0 commands=10 MAC=96 vector=44 events=0 parallel=0
+loss 0.58984375 -> 0.3055953979
+CPU inference cycles=0 commands=2 MAC=24 vector=8 events=0 parallel=0
+serial cycles=9486 commands=3 MAC=8192 vector=1280 events=3 parallel=0
+overlap cycles=8458 commands=3 MAC=8192 vector=1280 events=3 parallel=1024
+train cycles=172 commands=10 MAC=96 vector=44 events=0 parallel=6
+loss 0.58984375 -> 0.3055953979
+inference cycles=42 commands=2 MAC=24 vector=8 events=0 parallel=0
+PASS 3128 board/CPU words plus 8 repeated inference outputs
